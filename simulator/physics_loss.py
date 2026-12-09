@@ -24,14 +24,14 @@ Hints (no solutions):
   - Several constraints on one row ADD UP; across rows, take the MEAN.
 """
 import torch
-import torch.nn.functional as F  # noqa: F401  (you will need F.mse_loss)
+import torch.nn.functional as F
 
 VIOLATION_SCALE = 0.10      # metres
 
 
 def to_absolute(pred_scaled, y0, y_std):
     """Absolute values in metres from standardised outputs: y0 + pred_scaled * y_std. Shapes (N, 3), (N, 3), (3,) -> (N, 3)."""
-    raise NotImplementedError("your turn")
+    return y0 + pred_scaled * y_std
 
 
 def bounds_penalty(pred_scaled, y0, y_std):
@@ -42,7 +42,19 @@ def bounds_penalty(pred_scaled, y0, y_std):
         and how far isotherm exceeds (wall + skull).
     Divide each by VIOLATION_SCALE, square it, add the four up for the row, then average over the rows.
     """
-    raise NotImplementedError("your turn")
+    absolute = to_absolute(pred_scaled, y0, y_std)
+    skull, iso, wall = absolute[:, 0], absolute[:, 1], absolute[:, 2]
+    violations = torch.stack(
+        [
+            torch.relu(-skull),                 # skull below zero
+            torch.relu(-iso),                   # isotherm distance below zero
+            torch.relu(-wall),                  # wall below zero
+            torch.relu(iso - (wall + skull)),   # isotherm beyond the solid stack
+        ],
+        dim=1,
+    )                                           # shape (N, 4), each entry in metres, 0 when the physics is respected
+    per_row = ((violations / VIOLATION_SCALE) ** 2).sum(dim=1)
+    return per_row.mean()
 
 
 def no_regrowth_penalty(pred_now, pred_later, y_std, tol=0.0):
@@ -51,7 +63,8 @@ def no_regrowth_penalty(pred_now, pred_later, y_std, tol=0.0):
     Only column 2 (the wall) matters. The wall change in metres is pred * y_std[2]. Growth is (later - now - tol); it is a violation
     only when positive. Divide by VIOLATION_SCALE, square, and average over the rows.
     """
-    raise NotImplementedError("your turn")
+    growth = (pred_later[:, 2] - pred_now[:, 2]) * y_std[2] - tol     # metres; positive means the wall appears to grow back
+    return ((torch.relu(growth) / VIOLATION_SCALE) ** 2).mean()
 
 
 def combined_loss(pred, y_scaled, y0, y_std, pred_later=None, lam_bounds=1.0, lam_mono=1.0):
@@ -61,4 +74,11 @@ def combined_loss(pred, y_scaled, y0, y_std, pred_later=None, lam_bounds=1.0, la
         'mono'   : no_regrowth_penalty(pred, pred_later, y_std)   -- or 0 if pred_later is None
         'total'  : data + lam_bounds * bounds + lam_mono * mono
     """
-    raise NotImplementedError("your turn")
+    data = F.mse_loss(pred, y_scaled)
+    bounds = bounds_penalty(pred, y0, y_std)
+    if pred_later is None:
+        mono = torch.zeros((), dtype=pred.dtype, device=pred.device)
+    else:
+        mono = no_regrowth_penalty(pred, pred_later, y_std)
+    total = data + lam_bounds * bounds + lam_mono * mono
+    return {"data": data, "bounds": bounds, "mono": mono, "total": total}
