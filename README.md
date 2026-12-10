@@ -15,9 +15,9 @@ to estimate sensor noise/dropout behaviour. Nothing here has been validated on a
 - [x] Week 4: baselines
 - [x] Week 5: data-only GRU
 - [x] Week 6: physics-informed GRU (`docs/decisions.md`)
-- [~] Week 7: sensor-failure experiment (`docs/findings_week7.md`; re-run on frozen data)
+- [x] Week 7: sensor-failure experiment (`docs/findings_week7.md`)
 - [x] Week 8 (development part): classical baseline and per-sensor breakdown (`docs/findings_week8.md`)
-- [ ] Week 8 (final): one-shot test and out-of-distribution evaluation: `python simulator/final_evaluation.py --final` (run once, on frozen data)
+- [x] Week 8 (final): one-shot test and out-of-distribution evaluation, run once on 10 Dec 2026 (`docs/findings_final.md`)
 - [ ] Weeks 9-11: dashboard, report, release
 
 ## Structure
@@ -35,5 +35,5 @@ python simulator/make_dataset.py
 python simulator/train_pinn.py
 python simulator/sensor_dropout.py
 python simulator/final_evaluation.py            # development run (validation only)
-python simulator/final_evaluation.py --final    # ONCE, at the very end: adds the test sets
+python simulator/final_evaluation.py --final    # already run once; it refuses to run again (see docs/findings_final.md)
 ```
