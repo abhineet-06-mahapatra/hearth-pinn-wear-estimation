@@ -112,26 +112,29 @@ def fit_dropout(sets, y_std, seed, lam_b, lam_m, hidden=HIDDEN, epochs=40, patie
     return model, hist
 
 
-def evaluate_dropout(model, va, y_std):
-    """Score a model on validation windows with k = 0..3 sensors failed. Returns a list of dicts, one per k, averaged over the
-    combinations of which k sensors failed."""
+def evaluate_combos(model, va, y_std):
+    """Score a model on windows (validation or test) for EVERY combination of failed sensors: none, each single sensor, each pair, all
+    three (8 combinations). Returns a list of dicts with the failed sensors as a tuple of indices (0 = TC1, 1 = TC2, 2 = TC3)."""
     X = torch.as_tensor(va["X"], dtype=torch.float32)
     nxt = wd.pair_index(va["scenario"], va["day"], STRIDE)
     rows = []
     for k in range(N_SENSORS + 1):
-        r2s, bounds, regrowth = [], [], []
         for combo in itertools.combinations(range(N_SENSORS), k):
             mask = np.zeros((len(X), N_SENSORS), dtype=bool)
             mask[:, list(combo)] = True
             pred = tg.predict(model, mask_sensors(X, torch.as_tensor(mask)).numpy()) * y_std
-            r2s.append(tg.r2_per_target(va["y"], pred))
+            r2 = tg.r2_per_target(va["y"], pred)
             b, g = tp.violation_rates(va["y0"] + pred, pred[:, 2], nxt)
-            bounds.append(b)
-            regrowth.append(g)
-        r2 = np.mean(r2s, axis=0)
-        rows.append(dict(k_failed=k, skull=r2[0], iso=r2[1], wall=r2[2],
-                         bounds_violation=float(np.mean(bounds)), regrowth=float(np.mean(regrowth))))
+            rows.append(dict(combo=combo, k_failed=k, skull=r2[0], iso=r2[1], wall=r2[2], bounds_violation=b, regrowth=g))
     return rows
+
+
+def evaluate_dropout(model, va, y_std):
+    """Score a model with k = 0..3 sensors failed. Returns a list of dicts, one per k, averaged over the combinations of which
+    k sensors failed."""
+    combos = pd.DataFrame(evaluate_combos(model, va, y_std))
+    means = combos.groupby("k_failed")[["skull", "iso", "wall", "bounds_violation", "regrowth"]].mean()
+    return [dict(k_failed=int(k), **{c: float(v) for c, v in row.items()}) for k, row in means.iterrows()]
 
 
 def summarise(runs, configs, n_seeds):

@@ -16,7 +16,8 @@ to estimate sensor noise/dropout behaviour. Nothing here has been validated on a
 - [x] Week 5: data-only GRU
 - [x] Week 6: physics-informed GRU (`docs/decisions.md`)
 - [~] Week 7: sensor-failure experiment (`docs/findings_week7.md`; re-run on frozen data)
-- [ ] Week 8: classical-inversion comparison, out-of-distribution test, final test-set evaluation
+- [x] Week 8 (development part): classical baseline and per-sensor breakdown (`docs/findings_week8.md`)
+- [ ] Week 8 (final): one-shot test and out-of-distribution evaluation: `python simulator/final_evaluation.py --final` (run once, on frozen data)
 - [ ] Weeks 9-11: dashboard, report, release
 
 ## Structure
@@ -33,4 +34,6 @@ pip install numpy pandas scipy scikit-learn matplotlib pytest torch
 python simulator/make_dataset.py
 python simulator/train_pinn.py
 python simulator/sensor_dropout.py
+python simulator/final_evaluation.py            # development run (validation only)
+python simulator/final_evaluation.py --final    # ONCE, at the very end: adds the test sets
 ```

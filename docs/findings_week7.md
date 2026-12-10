@@ -32,14 +32,14 @@ averaging over which sensors failed. Failures last the whole window, which is ha
 3. **The physical-plausibility advantage holds under failure.** Impossible predictions stay at 6 to 11% with the constraints against 36 to
    38% without, at every number of failed sensors.
 
-## Likely reason (a hypothesis, not tested)
+## Likely reason
 The three thermocouples sit in one 1D wall and see the same heat flux, so they are strongly correlated and one sensor carries most of what
-the network can use. A per-sensor breakdown (which single sensor is left) would test this and show whether any one sensor matters more.
+the network can use. The per-sensor breakdown in `docs/findings_week8.md` supports this: a single sensor is enough, and TC3 alone does as well as all three.
 
 ## Not shown
 - With all 3 sensors blank the networks give meaningless output (negative R2); they were never trained for it, so it is a floor, not a result.
 - Short outages in the middle of a window, and the 8 to 21 day outages in the fault model, are not tested separately.
-- The classical inversion baseline is not included in this experiment.
+- The classical baseline is not in this experiment; it is compared in `docs/findings_week8.md`.
 
 ## Consequence for the report
 Report the negative result plainly: constraints improve plausibility, not accuracy or robustness, on this simulated data. A harder
