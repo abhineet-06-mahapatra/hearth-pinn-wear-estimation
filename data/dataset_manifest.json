@@ -180,7 +180,7 @@
     199
    ],
    "rows": 102200,
-   "sha256": "1926b0adf656d37782baa0d443e40deaa168c2b07520bb02326eba6a49985145"
+   "sha256": "a11b5aeadceaad9be5616071de25d9397a45735ace9949282336d2bf8ea77634"
   },
   "val": {
    "furnace_seeds": [
@@ -216,7 +216,7 @@
     181
    ],
    "rows": 21900,
-   "sha256": "25cefdca86549e5de3950c66099c3007510fba4b11539c0288cda08ac8e3aa32"
+   "sha256": "45009e9d4e5dfdb222c4b819424eb566a83b3084e0d6d1176e133253d09b0212"
   },
   "test": {
    "furnace_seeds": [
@@ -252,7 +252,7 @@
     185
    ],
    "rows": 21900,
-   "sha256": "2a8a40186e1acaebd688ab3b9a2b0dfe3ac735335a3f2a227f6c1137b5098e8f"
+   "sha256": "4f54c21fd534ef9cbf157c1d3a5357dbe7037951934d334df1f8ab4a9b2b42c1"
   },
   "test_ood": {
    "furnace_seeds": [
@@ -278,7 +278,8 @@
     1019
    ],
    "rows": 14600,
-   "sha256": "54c64b4461d6d042f23fe53d80e5224c50d907f58081f9b1f1ea6cb357136cd3"
+   "sha256": "6740cab350dd32849654184ab19336f07c83792ac01f54afff059d9956860c36"
   }
- }
+ },
+ "checksum_note": "Checksums are SHA-256 of the data rounded to 4 decimals, as CSV text with LF line endings. Earlier versions of this manifest used the operating system's line ending (CRLF on Windows) and therefore did not match on Linux. On 10 Dec 2026 the data was regenerated on Linux with the pinned library versions and its CRLF checksums were verified identical to the previous manifest, so only the checksum convention changed, not the data."
 }

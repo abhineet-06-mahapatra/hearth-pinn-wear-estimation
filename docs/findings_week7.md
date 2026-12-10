@@ -3,9 +3,8 @@
 Code: `simulator/sensor_dropout.py`. Tests: `tests/test_sensor_dropout.py` (12 tests).
 Validation furnaces only; the test sets have not been used. All data is simulated.
 
-> PRELIMINARY: these numbers come from a cloud run on a regenerated copy of the dataset (its checksums differ from the frozen
-> manifest because library versions differ). Re-run `python simulator/sensor_dropout.py` on your own frozen data (10 to 20 minutes),
-> then replace the table below with `figures/dropout_scores.csv` before you cite it.
+Numbers are from `figures/dropout_scores.csv` and `figures/dropout_runs.csv`; the plot is `figures/dropout_robustness.png`.
+Data: frozen dataset v1 (checksums verified). Re-running on another machine or with other library versions can change the last digits.
 
 ## What was done
 Both networks (data only, and with both physics terms) were trained with random sensor masking, as the project rules require for

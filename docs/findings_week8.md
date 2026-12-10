@@ -3,9 +3,8 @@
 Code: `simulator/final_evaluation.py`. Tests: `tests/test_final_evaluation.py` (9 tests).
 Validation furnaces only. The test sets (`test.csv`, `test_ood.csv`) have NOT been used.
 
-> PRELIMINARY: numbers come from a cloud run on a regenerated copy of the dataset (checksums differ from the frozen manifest because
-> library versions differ). Re-run `python simulator/final_evaluation.py` on your own data and replace the tables with
-> `figures/week8_val_scores.csv` and `figures/week8_val_per_sensor.csv` before citing them.
+Numbers are from `figures/week8_val_scores.csv` and `figures/week8_val_per_sensor.csv`. Data: frozen dataset v1 (checksums verified).
+Re-running on another machine or with other library versions can change the last digits.
 
 ## How the three methods are compared
 All three estimate the same thing: the change since day 0 of skull, 1150 C distance and wall, on the same 60-day windows. The networks

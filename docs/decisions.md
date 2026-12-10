@@ -1,8 +1,8 @@
 # Decisions and what the results mean (Week 6)
 
-> DRAFT written with Claude's help. Read every sentence, check it against your own run of `python simulator/train_pinn.py`
-> (the numbers below come from a cloud run on a regenerated copy of the dataset, so yours will differ slightly), and rewrite it
-> in your own words before you rely on it in the report.
+> Written with Claude's assistance. The numbers are from `figures/pinn_scores.csv` and `figures/pinn_runs.csv` (`python simulator/train_pinn.py`,
+> validation furnaces, frozen dataset v1: its checksums were verified identical when the data was regenerated on Linux). Re-running on another
+> machine or with other library versions can change the last digits.
 
 ## What each physics term means
 

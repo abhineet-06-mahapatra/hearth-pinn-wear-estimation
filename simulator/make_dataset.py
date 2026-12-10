@@ -90,8 +90,10 @@ def build_all(n_in=200, n_ood=20, verbose=False):
 
 
 def checksum(df):
-    """SHA-256 of the data rounded to 4 decimals, so tiny floating-point differences do not matter."""
-    text = df[sorted(df.columns)].round(4).to_csv(index=False)
+    """SHA-256 of the data rounded to 4 decimals, so tiny floating-point differences do not matter.
+    Line endings are fixed to LF: without this, pandas uses the operating system's line ending (CRLF on Windows), so the same data
+    would get a different checksum on Windows and on Linux."""
+    text = df[sorted(df.columns)].round(4).to_csv(index=False, lineterminator="\n")
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 

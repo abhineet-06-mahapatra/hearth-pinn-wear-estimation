@@ -91,3 +91,12 @@ def test_manifest_lists_every_split_with_checksum(small):
     m = md.manifest(splits, frames)
     assert set(m["splits"]) == {"train", "val", "test", "test_ood"}
     assert all(len(v["sha256"]) == 64 for v in m["splits"].values())
+
+
+def test_checksum_does_not_depend_on_the_operating_systems_line_ending():
+    """The same data must give the same checksum on Windows and Linux: the text that is hashed always uses LF."""
+    import hashlib
+    d = md.make_furnace(5)
+    text = d[sorted(d.columns)].round(4).to_csv(index=False, lineterminator="\n")
+    assert md.checksum(d) == hashlib.sha256(text.encode("utf-8")).hexdigest()
+    assert "\r" not in text
