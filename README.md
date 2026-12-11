@@ -42,6 +42,8 @@ python simulator/final_evaluation.py --final    # already run once; it refuses t
 ```
 
 ## Dashboard
+**Live demo:** https://hearth-pinn-wear-estimation-yv5bf5el9qzcdg6kkqumh6.streamlit.app/ (free hosting: if it is asleep, click the button to wake it; all data are simulated)
+
 An interactive dashboard replays simulated furnaces, lets you blank thermocouples and watch the classical method and both networks react,
 and lets you build your own hearth wall with the project's heat-transfer model. **All data are simulated.**
 ```
