@@ -20,7 +20,7 @@ to estimate sensor noise/dropout behaviour. Nothing here has been validated on a
 - [x] Week 8 (final): one-shot test and out-of-distribution evaluation, run once on 10 Dec 2026 (`docs/findings_final.md`)
 - [x] Week 9: interactive dashboard (`dashboard/`)
 - [x] Week 10: research report
-- [ ] Week 11: release (licence, tidy `requirements.txt`, tag)
+- [x] Week 11: release (MIT licence, tidy `requirements.txt`, tag `v1.0`)
 
 ## Structure
 - `simulator/`  heat-transfer simulators, dataset generator, baselines, GRU and physics-informed training, sensor-failure experiment
@@ -33,7 +33,7 @@ to estimate sensor noise/dropout behaviour. Nothing here has been validated on a
 
 ## Reproduce
 ```
-pip install numpy pandas scipy scikit-learn matplotlib pytest torch
+pip install -r requirements.txt
 python simulator/make_dataset.py
 python simulator/train_pinn.py
 python simulator/sensor_dropout.py
@@ -55,3 +55,6 @@ It needs no PyTorch and no generated data: the two networks are stored as small 
 `python simulator/make_dataset.py`, run `python dashboard/export_models.py` (single seed, same recipe as the experiments).
 The dashboard networks are a demonstration; the study's numbers come from the 3-seed runs in `figures/`.
 To publish it free, push the repo and deploy `dashboard/app.py` on Streamlit Community Cloud (share.streamlit.io); it uses `dashboard/requirements.txt`.
+
+## Licence and caveats
+MIT licence (see `LICENSE`). All results come from simulated data and have not been validated on a real furnace or reviewed by a domain expert. The code, experiments and report were developed with the assistance of Claude (Anthropic).
