@@ -1,5 +1,6 @@
 """
-physics_loss.py  (Week 6)  --  THIS FILE IS YOURS TO WRITE.
+physics_loss.py  (Week 6)
+The two physical rules added to the training loss of the physics-informed network.
 
 The network outputs, for each 60-day window, three numbers in STANDARDISED units: the estimated change since day 0 of
   column 0: skull thickness,  column 1: 1150 C isotherm distance,  column 2: remaining wall (ceramic + carbon).
@@ -12,16 +13,8 @@ Two facts are true of every real hearth, and the data-only network knows neither
   2. Wear does not undo itself.  The remaining wall never grows back, so for two windows of the SAME furnace, the later one
      cannot have a larger wall change than the earlier one.
 
-Your job: write the four functions below so that tests/test_physics_loss.py passes. Run it with
-        python -m pytest tests/test_physics_loss.py -v
-Each test says in its name and docstring what it expects, with hand-calculated numbers. Work through them in order.
-
 A violation is measured in units of VIOLATION_SCALE = 0.10 m, so a 5 cm violation costs (0.05 / 0.10)^2 = 0.25.
-Hints (no solutions):
-  - torch.relu(x) is x where x > 0 and 0 elsewhere; it turns "how far past the limit" into a penalty that is 0 when the limit is respected.
-  - Square the violation so small errors cost little and large ones cost a lot.
-  - Work on whole batches at once (tensors of shape (N, 3)); do not write a Python loop over rows.
-  - Several constraints on one row ADD UP; across rows, take the MEAN.
+Several violations on one row add up; across rows the mean is taken. Tests: tests/test_physics_loss.py.
 """
 import torch
 import torch.nn.functional as F

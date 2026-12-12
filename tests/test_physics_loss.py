@@ -1,7 +1,6 @@
 """
 The specification of physics_loss.py, written as tests with hand-calculated answers.
 Run:  python -m pytest tests/test_physics_loss.py -v
-Work through them from the top. Each one tells you what the function must do.
 """
 import os
 import sys

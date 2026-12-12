@@ -18,8 +18,8 @@ The simulator models one slice of the wall: hot metal, the skull, a ceramic laye
 I compared three ways of estimating the change in skull, wall and 1150 °C isotherm position:
 
 - a classical method that extends the line through two thermocouples,
-- a GRU network trained on the readings,
-- the same GRU with two physical rules added to its loss: thicknesses can't be negative, and the wall can't grow back.
+- a GRU network trained on the readings (ridge and boosted trees were added in a follow-up),
+- the same GRU with two physical constraints added to its loss: thicknesses can't be negative, and the wall can't grow back.
 
 ## Results
 
@@ -29,20 +29,34 @@ On the 30 test furnaces, all sensors working (R² of the change since day 0; the
 |---|---|---|---|
 | Classical | −0.55 | −0.94 | 30% |
 | GRU | 0.86 | 0.24 | 27% |
-| GRU with physical rules | 0.85 | 0.34 | 8% |
+| GRU with physical constraints | 0.85 | 0.34 | 8% |
 
 ![Results on test and out-of-distribution furnaces](figures/report/final-results.png)
 
 - Both networks beat the classical method by a wide margin. The classical one is worse than guessing "no change".
 - The skull is easy to estimate. The wall is not: all three thermocouples sit in the same heat-flow path, so they can't tell ceramic wear from carbon wear, and other things (skull, conductivity, flow) move the readings more than wear does.
-- The physical rules cut impossible predictions from 27% to 8% without losing accuracy. On the out-of-distribution furnaces the wall score was about 0.1 higher too, but that is from only three training seeds, so I'd call it consistent, not proven.
-- I expected the physical rules to make the network cope better when thermocouples fail. They didn't. Losing one or two of the three sensors barely hurt either network, because the sensors carry mostly the same information.
+- The constraints cut impossible predictions from 27% to 8% without losing accuracy.
 
-The test sets were scored once, after all settings were fixed. The script refuses to run a second time.
+The test sets were scored once for this table, after all settings were fixed. The script refuses to run a second time.
+
+## Follow-up: is the network needed?
+
+I then added simpler models, gave every model the number of days since day 0, and scored everything on 50 new furnaces ([details](docs/findings_followup.md)). R² for skull / 1150 °C / wall:
+
+| | New furnaces (30) | New out-of-distribution furnaces (20) |
+|---|---|---|
+| GRU with constraints | 0.83 / 0.34 / 0.31 | 0.74 / 0.26 / 0.19 |
+| GRU with constraints, plus day | 0.82 / 0.34 / 0.31 | 0.76 / 0.40 / 0.37 |
+| Boosted trees, plus day | 0.80 / 0.43 / 0.41 | 0.68 / 0.33 / 0.33 |
+
+- **Inside the training ranges the GRU is not shown to be better than boosted trees.** Outside them it holds up better, mainly on the skull.
+- **Clipping the outputs removes all impossible predictions**, so the loss constraints are not needed for that.
+- The higher in-range wall score from the constraints did not repeat on the new furnaces.
+- Losing two sensors barely mattered on the first test set but cost about 0.07 R² on the new in-range furnaces.
 
 ## Limits
 
-One-dimensional wall slice. The ceramic conductivity, the hot-side heat transfer coefficient, the skull growth and melt rates and the heat capacities are assumptions (see `parameters.csv`, where every value is marked sourced or assumed). The simulated furnaces never reach end of life. Three seeds, 30 test furnaces. The classical method is a simple version of the industry approach, not a commercial one. The "physics" is two inequality rules, not the heat equation.
+One-dimensional wall slice. The ceramic conductivity, the hot-side heat transfer coefficient, the skull growth and melt rates and the heat capacities are assumptions (see `parameters.csv`, where every value is marked sourced or assumed). The simulated furnaces never reach end of life. Three seeds, 30 test furnaces. The classical method is a simple version of the industry approach, not a commercial one. The "physics" is two inequality constraints, not the heat equation. Absolute thicknesses, and so the share of impossible predictions, assume the day-0 values are known; in a real furnace the day-0 skull is not.
 
 ## Running it
 
@@ -51,6 +65,7 @@ pip install -r requirements.txt
 python simulator/make_dataset.py            # generates the data (not committed)
 python simulator/train_pinn.py              # the four-way comparison of the physical rules
 python simulator/sensor_dropout.py          # sensor-failure experiment
+python simulator/followup.py                     # follow-up models on validation furnaces
 python simulator/final_evaluation.py        # development run on validation furnaces
 python -m pytest tests -q
 ```
