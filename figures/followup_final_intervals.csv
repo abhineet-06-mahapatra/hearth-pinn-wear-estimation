@@ -1,0 +1,13 @@
+split,a,b,target,r2_a_minus_b,low95,high95
+fresh,trees +day,GRU physics +day,skull,-0.0251,-0.0495,-0.0011
+fresh,trees +day,GRU physics +day,iso,0.0725,-0.0201,0.1728
+fresh,trees +day,GRU physics +day,wall,0.089,-0.0128,0.1576
+fresh_ood,trees +day,GRU physics +day,skull,-0.0887,-0.164,-0.0299
+fresh_ood,trees +day,GRU physics +day,iso,-0.0833,-0.1922,-0.0038
+fresh_ood,trees +day,GRU physics +day,wall,-0.0502,-0.1723,0.0353
+test,trees +day,GRU physics +day,skull,-0.0197,-0.0422,0.0007
+test,trees +day,GRU physics +day,iso,0.0166,-0.1183,0.1325
+test,trees +day,GRU physics +day,wall,0.0019,-0.3608,0.106
+test_ood,trees +day,GRU physics +day,skull,-0.0676,-0.1463,-0.0199
+test_ood,trees +day,GRU physics +day,iso,-0.046,-0.1351,0.1085
+test_ood,trees +day,GRU physics +day,wall,-0.0445,-0.1686,0.1053

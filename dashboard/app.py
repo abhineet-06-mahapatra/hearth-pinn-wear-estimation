@@ -179,7 +179,9 @@ def page_overview():
     st.markdown(
         "- **Neural networks beat the classical method** on every target, on test and out-of-distribution furnaces.\n"
         "- **The skull can be estimated; the wall and the 1150 °C isotherm are hard** (R² 0.2 to 0.4).\n"
-        "- **The physics terms remove most impossible predictions** (a negative skull, an isotherm outside the solid, a wall that grows back) at no cost in accuracy.\n"
+        "- **The physics terms remove most impossible predictions** (a negative skull, an isotherm outside the solid, a wall that grows back) at no cost in accuracy. "
+        "A follow-up found that simply clipping the outputs removes all impossible values.\n"
+        "- **Follow-up on new furnaces:** inside the training ranges the network is not shown to beat boosted trees given the elapsed days.\n"
         "- **They did not make the network more robust to thermocouple failure**: the three sensors are largely redundant, and TC3 alone is as informative as all three.")
     st.subheader("Hypotheses")
     st.dataframe(pd.DataFrame({
@@ -187,7 +189,7 @@ def page_overview():
         "Hypothesis": ["A neural network estimates wear better than the classical extrapolation.",
                        "The physics-informed network has lower error than the data-only network on unseen furnaces.",
                        "With 1 or 2 thermocouples failed, the physics-informed network loses less accuracy."],
-        "Outcome": ["Supported", "Partly supported (consistent, not proven)", "Not supported"]}), hide_index=True, width="stretch")
+        "Outcome": ["Supported", "Not clearly supported (follow-up: only out of distribution)", "Not supported"]}), hide_index=True, width="stretch")
     st.subheader("How to use this dashboard")
     st.markdown("Pick a page in the sidebar. **Results explorer** shows every score. **Furnace replay** and **Network what-if** replay furnaces the "
                 "networks never saw. **Simulate a furnace** lets you build your own wall and see what moves the thermocouples.")

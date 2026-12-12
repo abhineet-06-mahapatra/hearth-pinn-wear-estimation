@@ -1,0 +1,877 @@
+split,model,post,k_failed,seed,skull,iso,wall,bounds_violation,regrowth
+fresh,GRU data-only,clip,0,0,0.83347,0.3924,0.35827,0.0,0.06592
+fresh,GRU data-only,clip,0,1,0.81929,0.32233,0.33407,0.0,0.11965
+fresh,GRU data-only,clip,0,2,0.85593,0.33268,0.30489,0.0,0.06816
+fresh,GRU data-only,clip,1,0,0.83141,0.3728,0.33971,0.0,0.067
+fresh,GRU data-only,clip,1,1,0.82139,0.32325,0.31858,0.0,0.11095
+fresh,GRU data-only,clip,1,2,0.85651,0.304,0.27368,0.0,0.06393
+fresh,GRU data-only,clip,2,0,0.82402,0.30342,0.27247,0.0,0.05398
+fresh,GRU data-only,clip,2,1,0.80695,0.30646,0.28095,0.0,0.08425
+fresh,GRU data-only,clip,2,2,0.84291,0.22575,0.19611,0.0,0.04461
+fresh,GRU data-only,clip+runmin,0,0,0.83347,0.46911,0.50148,0.0,0.0
+fresh,GRU data-only,clip+runmin,0,1,0.81929,0.11654,0.24745,0.0,0.0
+fresh,GRU data-only,clip+runmin,0,2,0.85593,0.42514,0.45007,0.0,0.0
+fresh,GRU data-only,clip+runmin,1,0,0.83141,0.44499,0.47558,0.0,0.0
+fresh,GRU data-only,clip+runmin,1,1,0.82139,0.10779,0.24558,0.0,0.0
+fresh,GRU data-only,clip+runmin,1,2,0.85651,0.31156,0.34329,0.0,0.0
+fresh,GRU data-only,clip+runmin,2,0,0.82402,0.35926,0.38616,0.0,0.0
+fresh,GRU data-only,clip+runmin,2,1,0.80695,0.25984,0.3547,0.0,0.0
+fresh,GRU data-only,clip+runmin,2,2,0.84291,0.22782,0.26396,0.0,0.0
+fresh,GRU data-only,none,0,0,0.83235,0.39125,0.35827,0.33679,0.06592
+fresh,GRU data-only,none,0,1,0.81831,0.31599,0.33407,0.26296,0.11965
+fresh,GRU data-only,none,0,2,0.85374,0.33107,0.30489,0.21383,0.06816
+fresh,GRU data-only,none,1,0,0.83057,0.37119,0.33971,0.30412,0.067
+fresh,GRU data-only,none,1,1,0.82055,0.31647,0.31858,0.26444,0.11095
+fresh,GRU data-only,none,1,2,0.85519,0.30287,0.27368,0.24,0.06393
+fresh,GRU data-only,none,2,0,0.82285,0.29597,0.27247,0.29086,0.05398
+fresh,GRU data-only,none,2,1,0.80662,0.29677,0.28095,0.28724,0.08425
+fresh,GRU data-only,none,2,2,0.84195,0.2232,0.19611,0.2321,0.04461
+fresh,GRU data-only +day,clip,0,0,0.82138,0.34736,0.31049,0.0,0.02736
+fresh,GRU data-only +day,clip,0,1,0.84334,0.43661,0.43513,0.0,0.06891
+fresh,GRU data-only +day,clip,0,2,0.80637,0.34451,0.29875,0.0,0.06045
+fresh,GRU data-only +day,clip,1,0,0.81134,0.29874,0.26622,0.0,0.0199
+fresh,GRU data-only +day,clip,1,1,0.84722,0.38617,0.37602,0.0,0.05506
+fresh,GRU data-only +day,clip,1,2,0.81874,0.31099,0.27789,0.0,0.04585
+fresh,GRU data-only +day,clip,2,0,0.76672,0.21731,0.18746,0.0,0.01368
+fresh,GRU data-only +day,clip,2,1,0.82263,0.30389,0.2785,0.0,0.03897
+fresh,GRU data-only +day,clip,2,2,0.80858,0.26654,0.24597,0.0,0.03085
+fresh,GRU data-only +day,clip+runmin,0,0,0.82138,0.43379,0.45412,0.0,0.0
+fresh,GRU data-only +day,clip+runmin,0,1,0.84334,0.43092,0.47935,0.0,0.0
+fresh,GRU data-only +day,clip+runmin,0,2,0.80637,0.36493,0.37394,0.0,0.0
+fresh,GRU data-only +day,clip+runmin,1,0,0.81134,0.35251,0.36472,0.0,0.0
+fresh,GRU data-only +day,clip+runmin,1,1,0.84722,0.38455,0.42362,0.0,0.0
+fresh,GRU data-only +day,clip+runmin,1,2,0.81874,0.33105,0.34539,0.0,0.0
+fresh,GRU data-only +day,clip+runmin,2,0,0.76672,0.27355,0.28309,0.0,0.0
+fresh,GRU data-only +day,clip+runmin,2,1,0.82263,0.30239,0.32211,0.0,0.0
+fresh,GRU data-only +day,clip+runmin,2,2,0.80858,0.29409,0.31335,0.0,0.0
+fresh,GRU data-only +day,none,0,0,0.82026,0.34057,0.31049,0.40617,0.02736
+fresh,GRU data-only +day,none,0,1,0.83797,0.44412,0.43513,0.35111,0.06891
+fresh,GRU data-only +day,none,0,2,0.80506,0.34203,0.29875,0.40444,0.06045
+fresh,GRU data-only +day,none,1,0,0.81049,0.28533,0.26622,0.39317,0.0199
+fresh,GRU data-only +day,none,1,1,0.84109,0.39119,0.37602,0.34198,0.05506
+fresh,GRU data-only +day,none,1,2,0.81502,0.30749,0.27789,0.3423,0.04585
+fresh,GRU data-only +day,none,2,0,0.76629,0.18498,0.18746,0.38856,0.01368
+fresh,GRU data-only +day,none,2,1,0.81792,0.30203,0.2785,0.30173,0.03897
+fresh,GRU data-only +day,none,2,2,0.80569,0.25769,0.24597,0.27926,0.03085
+fresh,GRU physics,clip,0,0,0.82126,0.36513,0.32435,0.0,0.0403
+fresh,GRU physics,clip,0,1,0.85219,0.35646,0.32468,0.0,0.04826
+fresh,GRU physics,clip,0,2,0.80485,0.31453,0.27505,0.0,0.04129
+fresh,GRU physics,clip,1,0,0.81822,0.33432,0.2902,0.0,0.0374
+fresh,GRU physics,clip,1,1,0.84384,0.33165,0.31532,0.0,0.04444
+fresh,GRU physics,clip,1,2,0.80958,0.30014,0.26113,0.0,0.0408
+fresh,GRU physics,clip,2,0,0.81029,0.27154,0.22506,0.0,0.03997
+fresh,GRU physics,clip,2,1,0.83724,0.2911,0.27476,0.0,0.03292
+fresh,GRU physics,clip,2,2,0.79081,0.25796,0.22424,0.0,0.03333
+fresh,GRU physics,clip+runmin,0,0,0.82126,0.47288,0.49236,0.0,0.0
+fresh,GRU physics,clip+runmin,0,1,0.85219,0.36005,0.40269,0.0,0.0
+fresh,GRU physics,clip+runmin,0,2,0.80485,0.44416,0.48868,0.0,0.0
+fresh,GRU physics,clip+runmin,1,0,0.81822,0.39153,0.41728,0.0,0.0
+fresh,GRU physics,clip+runmin,1,1,0.84384,0.31739,0.36975,0.0,0.0
+fresh,GRU physics,clip+runmin,1,2,0.80958,0.35103,0.40122,0.0,0.0
+fresh,GRU physics,clip+runmin,2,0,0.81029,0.30905,0.32944,0.0,0.0
+fresh,GRU physics,clip+runmin,2,1,0.83724,0.31983,0.36887,0.0,0.0
+fresh,GRU physics,clip+runmin,2,2,0.79081,0.26644,0.30888,0.0,0.0
+fresh,GRU physics,none,0,0,0.82075,0.36214,0.32435,0.0237,0.0403
+fresh,GRU physics,none,0,1,0.84958,0.35778,0.32468,0.0916,0.04826
+fresh,GRU physics,none,0,2,0.80457,0.31257,0.27505,0.02593,0.04129
+fresh,GRU physics,none,1,0,0.81736,0.33229,0.2902,0.01761,0.0374
+fresh,GRU physics,none,1,1,0.84208,0.33104,0.31532,0.06724,0.04444
+fresh,GRU physics,none,1,2,0.80914,0.29909,0.26113,0.02123,0.0408
+fresh,GRU physics,none,2,0,0.80942,0.27034,0.22506,0.01523,0.03997
+fresh,GRU physics,none,2,1,0.8367,0.28935,0.27476,0.03276,0.03292
+fresh,GRU physics,none,2,2,0.79014,0.25694,0.22424,0.01358,0.03333
+fresh,GRU physics +day,clip,0,0,0.82273,0.30317,0.2629,0.0,0.01766
+fresh,GRU physics +day,clip,0,1,0.84364,0.39301,0.37441,0.0,0.05
+fresh,GRU physics +day,clip,0,2,0.80801,0.33901,0.29178,0.0,0.03134
+fresh,GRU physics +day,clip,1,0,0.81146,0.26186,0.23043,0.0,0.01128
+fresh,GRU physics +day,clip,1,1,0.8461,0.3487,0.33344,0.0,0.04552
+fresh,GRU physics +day,clip,1,2,0.8136,0.31618,0.29513,0.0,0.02562
+fresh,GRU physics +day,clip,2,0,0.77359,0.19632,0.16717,0.0,0.00896
+fresh,GRU physics +day,clip,2,1,0.83011,0.28457,0.27549,0.0,0.03126
+fresh,GRU physics +day,clip,2,2,0.80476,0.27132,0.26352,0.0,0.02032
+fresh,GRU physics +day,clip+runmin,0,0,0.82273,0.35622,0.3782,0.0,0.0
+fresh,GRU physics +day,clip+runmin,0,1,0.84364,0.40835,0.43578,0.0,0.0
+fresh,GRU physics +day,clip+runmin,0,2,0.80801,0.37336,0.38169,0.0,0.0
+fresh,GRU physics +day,clip+runmin,1,0,0.81146,0.29559,0.29349,0.0,0.0
+fresh,GRU physics +day,clip+runmin,1,1,0.8461,0.33976,0.36314,0.0,0.0
+fresh,GRU physics +day,clip+runmin,1,2,0.8136,0.35078,0.3769,0.0,0.0
+fresh,GRU physics +day,clip+runmin,2,0,0.77359,0.23118,0.23146,0.0,0.0
+fresh,GRU physics +day,clip+runmin,2,1,0.83011,0.2798,0.29399,0.0,0.0
+fresh,GRU physics +day,clip+runmin,2,2,0.80476,0.30939,0.33715,0.0,0.0
+fresh,GRU physics +day,none,0,0,0.82196,0.29929,0.2629,0.02914,0.01766
+fresh,GRU physics +day,none,0,1,0.84106,0.39385,0.37441,0.07037,0.05
+fresh,GRU physics +day,none,0,2,0.8056,0.33593,0.29178,0.0516,0.03134
+fresh,GRU physics +day,none,1,0,0.81103,0.25854,0.23043,0.01802,0.01128
+fresh,GRU physics +day,none,1,1,0.84416,0.34839,0.33344,0.06444,0.04552
+fresh,GRU physics +day,none,1,2,0.81048,0.31486,0.29513,0.04436,0.02562
+fresh,GRU physics +day,none,2,0,0.77342,0.19245,0.16717,0.00979,0.00896
+fresh,GRU physics +day,none,2,1,0.8289,0.28313,0.27549,0.06016,0.03126
+fresh,GRU physics +day,none,2,2,0.80195,0.2715,0.26352,0.0223,0.02032
+fresh,classical,none,0,0,-0.6084,-0.43259,-0.74875,0.29432,0.10373
+fresh,classical,none,1,0,-0.6084,-0.23828,-0.50515,0.09811,0.03458
+fresh,classical,none,2,0,-0.6084,-0.14112,-0.38334,0.0,0.0
+fresh,ridge,clip,0,0,0.72714,0.21709,0.15165,0.0,0.05796
+fresh,ridge,clip,0,1,0.72881,0.2187,0.15433,0.0,0.05199
+fresh,ridge,clip,0,2,0.72948,0.21796,0.1524,0.0,0.05249
+fresh,ridge,clip,1,0,0.60944,0.21594,0.14453,0.0,0.033
+fresh,ridge,clip,1,1,0.61097,0.21796,0.14657,0.0,0.02852
+fresh,ridge,clip,1,2,0.61255,0.21688,0.14577,0.0,0.03118
+fresh,ridge,clip,2,0,0.37683,0.14333,0.08661,0.0,0.01153
+fresh,ridge,clip,2,1,0.37854,0.14597,0.089,0.0,0.00539
+fresh,ridge,clip,2,2,0.37978,0.14534,0.08888,0.0,0.0097
+fresh,ridge,clip+runmin,0,0,0.72714,0.2091,0.2411,0.0,0.0
+fresh,ridge,clip+runmin,0,1,0.72881,0.21313,0.2427,0.0,0.0
+fresh,ridge,clip+runmin,0,2,0.72948,0.21399,0.24286,0.0,0.0
+fresh,ridge,clip+runmin,1,0,0.60944,0.22921,0.24727,0.0,0.0
+fresh,ridge,clip+runmin,1,1,0.61097,0.22688,0.24352,0.0,0.0
+fresh,ridge,clip+runmin,1,2,0.61255,0.22907,0.24625,0.0,0.0
+fresh,ridge,clip+runmin,2,0,0.37683,0.1656,0.1662,0.0,0.0
+fresh,ridge,clip+runmin,2,1,0.37854,0.16275,0.16015,0.0,0.0
+fresh,ridge,clip+runmin,2,2,0.37978,0.16578,0.16539,0.0,0.0
+fresh,ridge,none,0,0,0.60959,0.20521,0.15165,0.39309,0.05796
+fresh,ridge,none,0,1,0.61033,0.20744,0.15433,0.39654,0.05199
+fresh,ridge,none,0,2,0.60945,0.20624,0.1524,0.3921,0.05249
+fresh,ridge,none,1,0,0.57901,0.20169,0.14453,0.33045,0.033
+fresh,ridge,none,1,1,0.58125,0.20517,0.14657,0.33021,0.02852
+fresh,ridge,none,1,2,0.58191,0.2033,0.14577,0.3316,0.03118
+fresh,ridge,none,2,0,0.37553,0.12572,0.08661,0.2893,0.01153
+fresh,ridge,none,2,1,0.37766,0.1305,0.089,0.26337,0.00539
+fresh,ridge,none,2,2,0.37862,0.12827,0.08888,0.29728,0.0097
+fresh,ridge +day,clip,0,0,0.73544,0.25318,0.19428,0.0,0.04751
+fresh,ridge +day,clip,0,1,0.73772,0.25545,0.19732,0.0,0.04254
+fresh,ridge +day,clip,0,2,0.73793,0.25469,0.19463,0.0,0.04154
+fresh,ridge +day,clip,1,0,0.61935,0.24826,0.18682,0.0,0.02736
+fresh,ridge +day,clip,1,1,0.62177,0.25104,0.18989,0.0,0.02206
+fresh,ridge +day,clip,1,2,0.62264,0.2496,0.18826,0.0,0.02537
+fresh,ridge +day,clip,2,0,0.38808,0.17587,0.13078,0.0,0.01095
+fresh,ridge +day,clip,2,1,0.3908,0.17937,0.13449,0.0,0.00282
+fresh,ridge +day,clip,2,2,0.39131,0.17867,0.13403,0.0,0.00846
+fresh,ridge +day,clip+runmin,0,0,0.73544,0.26179,0.2786,0.0,0.0
+fresh,ridge +day,clip+runmin,0,1,0.73772,0.26562,0.27993,0.0,0.0
+fresh,ridge +day,clip+runmin,0,2,0.73793,0.26606,0.27843,0.0,0.0
+fresh,ridge +day,clip+runmin,1,0,0.61935,0.26566,0.26884,0.0,0.0
+fresh,ridge +day,clip+runmin,1,1,0.62177,0.26544,0.26691,0.0,0.0
+fresh,ridge +day,clip+runmin,1,2,0.62264,0.26602,0.26887,0.0,0.0
+fresh,ridge +day,clip+runmin,2,0,0.38808,0.19532,0.18315,0.0,0.0
+fresh,ridge +day,clip+runmin,2,1,0.3908,0.194,0.17786,0.0,0.0
+fresh,ridge +day,clip+runmin,2,2,0.39131,0.19626,0.18297,0.0,0.0
+fresh,ridge +day,none,0,0,0.61743,0.24063,0.19428,0.39556,0.04751
+fresh,ridge +day,none,0,1,0.61843,0.24347,0.19732,0.40444,0.04254
+fresh,ridge +day,none,0,2,0.61719,0.24246,0.19463,0.39753,0.04154
+fresh,ridge +day,none,1,0,0.58919,0.23293,0.18682,0.33325,0.02736
+fresh,ridge +day,none,1,1,0.59221,0.23717,0.18989,0.33374,0.02206
+fresh,ridge +day,none,1,2,0.59224,0.2353,0.18826,0.33737,0.02537
+fresh,ridge +day,none,2,0,0.38696,0.15708,0.13078,0.30263,0.01095
+fresh,ridge +day,none,2,1,0.39009,0.16284,0.13449,0.27547,0.00282
+fresh,ridge +day,none,2,2,0.39033,0.16083,0.13403,0.30486,0.00846
+fresh,trees,clip,0,0,0.79842,0.37653,0.35625,0.0,0.16418
+fresh,trees,clip,0,1,0.78663,0.39916,0.38603,0.0,0.16965
+fresh,trees,clip,0,2,0.79804,0.37865,0.37388,0.0,0.17114
+fresh,trees,clip,1,0,0.813,0.3521,0.32711,0.0,0.15182
+fresh,trees,clip,1,1,0.80767,0.34136,0.33141,0.0,0.14992
+fresh,trees,clip,1,2,0.81222,0.33611,0.33046,0.0,0.15589
+fresh,trees,clip,2,0,0.81438,0.28958,0.2647,0.0,0.12438
+fresh,trees,clip,2,1,0.81216,0.28281,0.2573,0.0,0.13002
+fresh,trees,clip,2,2,0.81399,0.28615,0.26094,0.0,0.12811
+fresh,trees,clip+runmin,0,0,0.79842,0.31285,0.38876,0.0,0.0
+fresh,trees,clip+runmin,0,1,0.78663,0.39288,0.47585,0.0,0.0
+fresh,trees,clip+runmin,0,2,0.79804,0.35584,0.42795,0.0,0.0
+fresh,trees,clip+runmin,1,0,0.813,0.31769,0.39135,0.0,0.0
+fresh,trees,clip+runmin,1,1,0.80767,0.28855,0.37904,0.0,0.0
+fresh,trees,clip+runmin,1,2,0.81222,0.2678,0.35007,0.0,0.0
+fresh,trees,clip+runmin,2,0,0.81438,0.30892,0.38943,0.0,0.0
+fresh,trees,clip+runmin,2,1,0.81216,0.30809,0.38943,0.0,0.0
+fresh,trees,clip+runmin,2,2,0.81399,0.26155,0.34498,0.0,0.0
+fresh,trees,none,0,0,0.79832,0.37599,0.35625,0.2921,0.16418
+fresh,trees,none,0,1,0.78657,0.39187,0.38603,0.3158,0.16965
+fresh,trees,none,0,2,0.79798,0.38229,0.37388,0.28617,0.17114
+fresh,trees,none,1,0,0.81299,0.34802,0.32711,0.27202,0.15182
+fresh,trees,none,1,1,0.80766,0.33834,0.33141,0.30107,0.14992
+fresh,trees,none,1,2,0.81222,0.33727,0.33046,0.28469,0.15589
+fresh,trees,none,2,0,0.81438,0.28479,0.2647,0.2777,0.12438
+fresh,trees,none,2,1,0.81216,0.27909,0.2573,0.29012,0.13002
+fresh,trees,none,2,2,0.81399,0.28239,0.26094,0.28708,0.12811
+fresh,trees +day,clip,0,0,0.81048,0.42041,0.39856,0.0,0.14701
+fresh,trees +day,clip,0,1,0.79599,0.43687,0.41383,0.0,0.14428
+fresh,trees +day,clip,0,2,0.80453,0.43284,0.4081,0.0,0.14826
+fresh,trees +day,clip,1,0,0.82061,0.38761,0.3721,0.0,0.13018
+fresh,trees +day,clip,1,1,0.81618,0.39005,0.37003,0.0,0.1301
+fresh,trees +day,clip,1,2,0.81783,0.38841,0.37073,0.0,0.13416
+fresh,trees +day,clip,2,0,0.82068,0.33815,0.3146,0.0,0.1029
+fresh,trees +day,clip,2,1,0.81837,0.33092,0.30193,0.0,0.1126
+fresh,trees +day,clip,2,2,0.81768,0.32939,0.30601,0.0,0.11012
+fresh,trees +day,clip+runmin,0,0,0.81048,0.43098,0.46312,0.0,0.0
+fresh,trees +day,clip+runmin,0,1,0.79599,0.48871,0.51989,0.0,0.0
+fresh,trees +day,clip+runmin,0,2,0.80453,0.47984,0.50916,0.0,0.0
+fresh,trees +day,clip+runmin,1,0,0.82061,0.40587,0.44318,0.0,0.0
+fresh,trees +day,clip+runmin,1,1,0.81618,0.4076,0.44834,0.0,0.0
+fresh,trees +day,clip+runmin,1,2,0.81783,0.3937,0.4368,0.0,0.0
+fresh,trees +day,clip+runmin,2,0,0.82068,0.40705,0.45038,0.0,0.0
+fresh,trees +day,clip+runmin,2,1,0.81837,0.37382,0.41876,0.0,0.0
+fresh,trees +day,clip+runmin,2,2,0.81768,0.35583,0.40362,0.0,0.0
+fresh,trees +day,none,0,0,0.81038,0.4142,0.39856,0.28963,0.14701
+fresh,trees +day,none,0,1,0.79593,0.43651,0.41383,0.30667,0.14428
+fresh,trees +day,none,0,2,0.80447,0.42624,0.4081,0.28494,0.14826
+fresh,trees +day,none,1,0,0.8206,0.38388,0.3721,0.28716,0.13018
+fresh,trees +day,none,1,1,0.81617,0.39624,0.37003,0.29292,0.1301
+fresh,trees +day,none,1,2,0.81783,0.38675,0.37073,0.29177,0.13416
+fresh,trees +day,none,2,0,0.82068,0.3328,0.3146,0.27852,0.1029
+fresh,trees +day,none,2,1,0.81837,0.32969,0.30193,0.27654,0.1126
+fresh,trees +day,none,2,2,0.81768,0.32645,0.30601,0.29333,0.11012
+fresh_ood,GRU data-only,clip,0,0,0.72087,0.24271,0.19536,0.0,0.06082
+fresh_ood,GRU data-only,clip,0,1,0.77953,0.13371,0.02677,0.0,0.11082
+fresh_ood,GRU data-only,clip,0,2,0.6209,0.16832,0.15562,0.0,0.06604
+fresh_ood,GRU data-only,clip,1,0,0.7444,0.28947,0.2203,0.0,0.06343
+fresh_ood,GRU data-only,clip,1,1,0.77133,0.16265,0.05821,0.0,0.09925
+fresh_ood,GRU data-only,clip,1,2,0.60051,0.19961,0.17848,0.0,0.05622
+fresh_ood,GRU data-only,clip,2,0,0.7449,0.30195,0.23025,0.0,0.06256
+fresh_ood,GRU data-only,clip,2,1,0.807,0.226,0.11369,0.0,0.08346
+fresh_ood,GRU data-only,clip,2,2,0.67437,0.20843,0.1663,0.0,0.04378
+fresh_ood,GRU data-only,clip+runmin,0,0,0.72087,0.44172,0.37005,0.0,0.0
+fresh_ood,GRU data-only,clip+runmin,0,1,0.77953,-0.52864,-0.66767,0.0,0.0
+fresh_ood,GRU data-only,clip+runmin,0,2,0.6209,0.33958,0.25609,0.0,0.0
+fresh_ood,GRU data-only,clip+runmin,1,0,0.7444,0.40727,0.33573,0.0,0.0
+fresh_ood,GRU data-only,clip+runmin,1,1,0.77133,-0.45335,-0.58253,0.0,0.0
+fresh_ood,GRU data-only,clip+runmin,1,2,0.60051,0.33593,0.25509,0.0,0.0
+fresh_ood,GRU data-only,clip+runmin,2,0,0.7449,0.43272,0.37153,0.0,0.0
+fresh_ood,GRU data-only,clip+runmin,2,1,0.807,-0.02901,-0.11151,0.0,0.0
+fresh_ood,GRU data-only,clip+runmin,2,2,0.67437,0.33788,0.2715,0.0,0.0
+fresh_ood,GRU data-only,none,0,0,0.72073,0.18312,0.19536,0.47963,0.06082
+fresh_ood,GRU data-only,none,0,1,0.77943,0.09637,0.02677,0.36778,0.11082
+fresh_ood,GRU data-only,none,0,2,0.62017,0.12567,0.15562,0.33407,0.06604
+fresh_ood,GRU data-only,none,1,0,0.74423,0.23671,0.2203,0.47284,0.06343
+fresh_ood,GRU data-only,none,1,1,0.77101,0.12452,0.05793,0.37778,0.0995
+fresh_ood,GRU data-only,none,1,2,0.60013,0.14999,0.17848,0.39778,0.05622
+fresh_ood,GRU data-only,none,2,0,0.74463,0.23955,0.23025,0.42198,0.06256
+fresh_ood,GRU data-only,none,2,1,0.8068,0.17121,0.11369,0.45556,0.08346
+fresh_ood,GRU data-only,none,2,2,0.67418,0.1651,0.1663,0.36716,0.04378
+fresh_ood,GRU data-only +day,clip,0,0,0.73905,0.38395,0.35074,0.0,0.0347
+fresh_ood,GRU data-only +day,clip,0,1,0.78338,0.37409,0.32309,0.0,0.05933
+fresh_ood,GRU data-only +day,clip,0,2,0.77815,0.43177,0.37862,0.0,0.05448
+fresh_ood,GRU data-only +day,clip,1,0,0.74564,0.38325,0.34494,0.0,0.02711
+fresh_ood,GRU data-only +day,clip,1,1,0.73834,0.37639,0.33055,0.0,0.05124
+fresh_ood,GRU data-only +day,clip,1,2,0.76661,0.43476,0.37846,0.0,0.05
+fresh_ood,GRU data-only +day,clip,2,0,0.78011,0.36517,0.29074,0.0,0.01779
+fresh_ood,GRU data-only +day,clip,2,1,0.74198,0.39836,0.35478,0.0,0.04067
+fresh_ood,GRU data-only +day,clip,2,2,0.77492,0.41046,0.35251,0.0,0.0352
+fresh_ood,GRU data-only +day,clip+runmin,0,0,0.73905,0.46246,0.41419,0.0,0.0
+fresh_ood,GRU data-only +day,clip+runmin,0,1,0.78338,0.51427,0.47492,0.0,0.0
+fresh_ood,GRU data-only +day,clip+runmin,0,2,0.77815,0.57478,0.53456,0.0,0.0
+fresh_ood,GRU data-only +day,clip+runmin,1,0,0.74564,0.46816,0.43024,0.0,0.0
+fresh_ood,GRU data-only +day,clip+runmin,1,1,0.73834,0.50275,0.4671,0.0,0.0
+fresh_ood,GRU data-only +day,clip+runmin,1,2,0.76661,0.55195,0.50814,0.0,0.0
+fresh_ood,GRU data-only +day,clip+runmin,2,0,0.78011,0.45788,0.39962,0.0,0.0
+fresh_ood,GRU data-only +day,clip+runmin,2,1,0.74198,0.51537,0.4806,0.0,0.0
+fresh_ood,GRU data-only +day,clip+runmin,2,2,0.77492,0.53717,0.49056,0.0,0.0
+fresh_ood,GRU data-only +day,none,0,0,0.73873,0.31742,0.35074,0.46778,0.0347
+fresh_ood,GRU data-only +day,none,0,1,0.78163,0.33789,0.32309,0.39296,0.05933
+fresh_ood,GRU data-only +day,none,0,2,0.77801,0.34016,0.37862,0.54148,0.05448
+fresh_ood,GRU data-only +day,none,1,0,0.7454,0.30689,0.34494,0.48457,0.02711
+fresh_ood,GRU data-only +day,none,1,1,0.73641,0.34399,0.33055,0.37951,0.05124
+fresh_ood,GRU data-only +day,none,1,2,0.76621,0.36941,0.37846,0.48012,0.05
+fresh_ood,GRU data-only +day,none,2,0,0.77996,0.26667,0.29074,0.54667,0.01779
+fresh_ood,GRU data-only +day,none,2,1,0.74054,0.36217,0.35478,0.40062,0.04067
+fresh_ood,GRU data-only +day,none,2,2,0.77441,0.36378,0.35251,0.46272,0.0352
+fresh_ood,GRU physics,clip,0,0,0.71561,0.2521,0.19967,0.0,0.03582
+fresh_ood,GRU physics,clip,0,1,0.72332,0.29862,0.22495,0.0,0.03769
+fresh_ood,GRU physics,clip,0,2,0.79118,0.24853,0.15314,0.0,0.03284
+fresh_ood,GRU physics,clip,1,0,0.75123,0.28624,0.20795,0.0,0.03694
+fresh_ood,GRU physics,clip,1,1,0.73758,0.30221,0.23129,0.0,0.03806
+fresh_ood,GRU physics,clip,1,2,0.78296,0.27869,0.18717,0.0,0.03396
+fresh_ood,GRU physics,clip,2,0,0.77289,0.30127,0.21207,0.0,0.04291
+fresh_ood,GRU physics,clip,2,1,0.77014,0.29739,0.22153,0.0,0.03271
+fresh_ood,GRU physics,clip,2,2,0.78998,0.30786,0.22228,0.0,0.03072
+fresh_ood,GRU physics,clip+runmin,0,0,0.71561,0.40657,0.34666,0.0,0.0
+fresh_ood,GRU physics,clip+runmin,0,1,0.72332,0.36041,0.27742,0.0,0.0
+fresh_ood,GRU physics,clip+runmin,0,2,0.79118,0.33947,0.2807,0.0,0.0
+fresh_ood,GRU physics,clip+runmin,1,0,0.75123,0.41103,0.35441,0.0,0.0
+fresh_ood,GRU physics,clip+runmin,1,1,0.73758,0.33473,0.24405,0.0,0.0
+fresh_ood,GRU physics,clip+runmin,1,2,0.78296,0.33514,0.27677,0.0,0.0
+fresh_ood,GRU physics,clip+runmin,2,0,0.77289,0.43999,0.38576,0.0,0.0
+fresh_ood,GRU physics,clip+runmin,2,1,0.77014,0.33576,0.25643,0.0,0.0
+fresh_ood,GRU physics,clip+runmin,2,2,0.78998,0.36731,0.31047,0.0,0.0
+fresh_ood,GRU physics,none,0,0,0.71555,0.24324,0.19967,0.03741,0.03582
+fresh_ood,GRU physics,none,0,1,0.72268,0.28931,0.22495,0.06778,0.03769
+fresh_ood,GRU physics,none,0,2,0.79113,0.23706,0.15314,0.07259,0.03284
+fresh_ood,GRU physics,none,1,0,0.75105,0.27559,0.20795,0.05531,0.03694
+fresh_ood,GRU physics,none,1,1,0.73714,0.29172,0.23129,0.06519,0.03806
+fresh_ood,GRU physics,none,1,2,0.78275,0.26946,0.18717,0.05679,0.03396
+fresh_ood,GRU physics,none,2,0,0.77269,0.28931,0.21207,0.05802,0.04291
+fresh_ood,GRU physics,none,2,1,0.77002,0.28492,0.22153,0.0884,0.03271
+fresh_ood,GRU physics,none,2,2,0.78985,0.30088,0.22228,0.04951,0.03072
+fresh_ood,GRU physics +day,clip,0,0,0.74916,0.38525,0.35599,0.0,0.01455
+fresh_ood,GRU physics +day,clip,0,1,0.73954,0.45582,0.41729,0.0,0.03545
+fresh_ood,GRU physics +day,clip,0,2,0.78483,0.38839,0.32628,0.0,0.03582
+fresh_ood,GRU physics +day,clip,1,0,0.76526,0.38916,0.35323,0.0,0.00908
+fresh_ood,GRU physics +day,clip,1,1,0.74148,0.46299,0.40911,0.0,0.03943
+fresh_ood,GRU physics +day,clip,1,2,0.76515,0.41402,0.35375,0.0,0.02301
+fresh_ood,GRU physics +day,clip,2,0,0.79264,0.36184,0.29261,0.0,0.00597
+fresh_ood,GRU physics +day,clip,2,1,0.7695,0.47503,0.41895,0.0,0.03321
+fresh_ood,GRU physics +day,clip,2,2,0.79606,0.41907,0.35713,0.0,0.01455
+fresh_ood,GRU physics +day,clip+runmin,0,0,0.74916,0.43748,0.39621,0.0,0.0
+fresh_ood,GRU physics +day,clip+runmin,0,1,0.73954,0.51885,0.48795,0.0,0.0
+fresh_ood,GRU physics +day,clip+runmin,0,2,0.78483,0.54375,0.50202,0.0,0.0
+fresh_ood,GRU physics +day,clip+runmin,1,0,0.76526,0.4639,0.43133,0.0,0.0
+fresh_ood,GRU physics +day,clip+runmin,1,1,0.74148,0.52644,0.48549,0.0,0.0
+fresh_ood,GRU physics +day,clip+runmin,1,2,0.76515,0.54419,0.50331,0.0,0.0
+fresh_ood,GRU physics +day,clip+runmin,2,0,0.79264,0.44606,0.39293,0.0,0.0
+fresh_ood,GRU physics +day,clip+runmin,2,1,0.7695,0.53962,0.49612,0.0,0.0
+fresh_ood,GRU physics +day,clip+runmin,2,2,0.79606,0.51383,0.46903,0.0,0.0
+fresh_ood,GRU physics +day,none,0,0,0.749,0.37581,0.35599,0.05,0.01455
+fresh_ood,GRU physics +day,none,0,1,0.73869,0.44317,0.41729,0.09444,0.03545
+fresh_ood,GRU physics +day,none,0,2,0.78447,0.37162,0.32628,0.09778,0.03582
+fresh_ood,GRU physics +day,none,1,0,0.76517,0.37829,0.35323,0.03765,0.00908
+fresh_ood,GRU physics +day,none,1,1,0.74081,0.44765,0.40911,0.11198,0.03943
+fresh_ood,GRU physics +day,none,1,2,0.76461,0.40241,0.35375,0.07889,0.02301
+fresh_ood,GRU physics +day,none,2,0,0.79259,0.34833,0.29261,0.03753,0.00597
+fresh_ood,GRU physics +day,none,2,1,0.76922,0.45793,0.41895,0.1321,0.03321
+fresh_ood,GRU physics +day,none,2,2,0.7956,0.41141,0.35713,0.04481,0.01455
+fresh_ood,classical,none,0,0,-1.95509,-2.59391,-3.4732,0.71222,0.29664
+fresh_ood,classical,none,1,0,-1.95509,-0.9666,-1.75062,0.23741,0.09888
+fresh_ood,classical,none,2,0,-1.95509,-0.15295,-0.88934,0.0,0.0
+fresh_ood,ridge,clip,0,0,0.57844,0.37072,0.29228,0.0,0.06455
+fresh_ood,ridge,clip,0,1,0.58121,0.36758,0.29142,0.0,0.06082
+fresh_ood,ridge,clip,0,2,0.57672,0.36588,0.28762,0.0,0.06343
+fresh_ood,ridge,clip,1,0,0.57836,0.3722,0.3065,0.0,0.03607
+fresh_ood,ridge,clip,1,1,0.58116,0.37417,0.30789,0.0,0.03097
+fresh_ood,ridge,clip,1,2,0.58117,0.37378,0.30728,0.0,0.03408
+fresh_ood,ridge,clip,2,0,0.26761,0.25648,0.17536,0.0,0.01132
+fresh_ood,ridge,clip,2,1,0.27343,0.25902,0.18064,0.0,0.00485
+fresh_ood,ridge,clip,2,2,0.27455,0.26029,0.1814,0.0,0.00983
+fresh_ood,ridge,clip+runmin,0,0,0.57844,0.34884,0.23472,0.0,0.0
+fresh_ood,ridge,clip+runmin,0,1,0.58121,0.364,0.25601,0.0,0.0
+fresh_ood,ridge,clip+runmin,0,2,0.57672,0.35363,0.24024,0.0,0.0
+fresh_ood,ridge,clip+runmin,1,0,0.57836,0.42186,0.40236,0.0,0.0
+fresh_ood,ridge,clip+runmin,1,1,0.58116,0.42879,0.40699,0.0,0.0
+fresh_ood,ridge,clip+runmin,1,2,0.58117,0.42297,0.40288,0.0,0.0
+fresh_ood,ridge,clip+runmin,2,0,0.26761,0.32523,0.29906,0.0,0.0
+fresh_ood,ridge,clip+runmin,2,1,0.27343,0.32728,0.29941,0.0,0.0
+fresh_ood,ridge,clip+runmin,2,2,0.27455,0.32613,0.30046,0.0,0.0
+fresh_ood,ridge,none,0,0,0.56726,0.31064,0.29228,0.50593,0.06455
+fresh_ood,ridge,none,0,1,0.56886,0.30226,0.29142,0.52185,0.06082
+fresh_ood,ridge,none,0,2,0.56455,0.30143,0.28762,0.51815,0.06343
+fresh_ood,ridge,none,1,0,0.57675,0.31622,0.3065,0.51247,0.03607
+fresh_ood,ridge,none,1,1,0.57942,0.31869,0.30789,0.50889,0.03097
+fresh_ood,ridge,none,1,2,0.57945,0.31682,0.30728,0.52593,0.03408
+fresh_ood,ridge,none,2,0,0.2676,0.20691,0.17536,0.50062,0.01132
+fresh_ood,ridge,none,2,1,0.27343,0.21417,0.18064,0.48136,0.00485
+fresh_ood,ridge,none,2,2,0.27455,0.21185,0.1814,0.52111,0.00983
+fresh_ood,ridge +day,clip,0,0,0.57798,0.47271,0.40397,0.0,0.05112
+fresh_ood,ridge +day,clip,0,1,0.58021,0.46902,0.40276,0.0,0.04851
+fresh_ood,ridge +day,clip,0,2,0.57618,0.46733,0.39877,0.0,0.04813
+fresh_ood,ridge +day,clip,1,0,0.58149,0.46376,0.41436,0.0,0.02998
+fresh_ood,ridge +day,clip,1,1,0.5845,0.46593,0.41655,0.0,0.02351
+fresh_ood,ridge +day,clip,1,2,0.58434,0.46596,0.41585,0.0,0.02637
+fresh_ood,ridge +day,clip,2,0,0.27212,0.34318,0.28034,0.0,0.01082
+fresh_ood,ridge +day,clip,2,1,0.27885,0.34625,0.28769,0.0,0.00336
+fresh_ood,ridge +day,clip,2,2,0.27998,0.34816,0.28918,0.0,0.00746
+fresh_ood,ridge +day,clip+runmin,0,0,0.57798,0.47434,0.37818,0.0,0.0
+fresh_ood,ridge +day,clip+runmin,0,1,0.58021,0.48112,0.39025,0.0,0.0
+fresh_ood,ridge +day,clip+runmin,0,2,0.57618,0.47398,0.37863,0.0,0.0
+fresh_ood,ridge +day,clip+runmin,1,0,0.58149,0.50323,0.47873,0.0,0.0
+fresh_ood,ridge +day,clip+runmin,1,1,0.5845,0.50656,0.47999,0.0,0.0
+fresh_ood,ridge +day,clip+runmin,1,2,0.58434,0.5045,0.47891,0.0,0.0
+fresh_ood,ridge +day,clip+runmin,2,0,0.27212,0.38097,0.34049,0.0,0.0
+fresh_ood,ridge +day,clip+runmin,2,1,0.27885,0.3757,0.33551,0.0,0.0
+fresh_ood,ridge +day,clip+runmin,2,2,0.27998,0.38182,0.34279,0.0,0.0
+fresh_ood,ridge +day,none,0,0,0.5665,0.41507,0.40397,0.50778,0.05112
+fresh_ood,ridge +day,none,0,1,0.56747,0.40521,0.40276,0.52074,0.04851
+fresh_ood,ridge +day,none,0,2,0.56368,0.40447,0.39877,0.51741,0.04813
+fresh_ood,ridge +day,none,1,0,0.57991,0.40713,0.41436,0.51074,0.02998
+fresh_ood,ridge +day,none,1,1,0.58276,0.40937,0.41655,0.51049,0.02351
+fresh_ood,ridge +day,none,1,2,0.58265,0.40817,0.41585,0.53099,0.02637
+fresh_ood,ridge +day,none,2,0,0.27212,0.2904,0.28034,0.51543,0.01082
+fresh_ood,ridge +day,none,2,1,0.27885,0.29836,0.28769,0.49062,0.00336
+fresh_ood,ridge +day,none,2,2,0.27998,0.29701,0.28918,0.53148,0.00746
+fresh_ood,trees,clip,0,0,0.68288,0.2655,0.18996,0.0,0.16679
+fresh_ood,trees,clip,0,1,0.66971,0.24638,0.17616,0.0,0.16381
+fresh_ood,trees,clip,0,2,0.67575,0.23893,0.17043,0.0,0.16157
+fresh_ood,trees,clip,1,0,0.71798,0.28619,0.20811,0.0,0.15124
+fresh_ood,trees,clip,1,1,0.71293,0.27794,0.20162,0.0,0.15249
+fresh_ood,trees,clip,1,2,0.71594,0.27829,0.20812,0.0,0.15137
+fresh_ood,trees,clip,2,0,0.74366,0.26765,0.18494,0.0,0.13333
+fresh_ood,trees,clip,2,1,0.7361,0.28076,0.19876,0.0,0.13769
+fresh_ood,trees,clip,2,2,0.75287,0.29703,0.21986,0.0,0.13495
+fresh_ood,trees,clip+runmin,0,0,0.68288,0.16333,0.04071,0.0,0.0
+fresh_ood,trees,clip+runmin,0,1,0.66971,0.17165,0.07621,0.0,0.0
+fresh_ood,trees,clip+runmin,0,2,0.67575,0.2335,0.13822,0.0,0.0
+fresh_ood,trees,clip+runmin,1,0,0.71798,0.201,0.09634,0.0,0.0
+fresh_ood,trees,clip+runmin,1,1,0.71293,0.20933,0.11125,0.0,0.0
+fresh_ood,trees,clip+runmin,1,2,0.71594,0.24377,0.14745,0.0,0.0
+fresh_ood,trees,clip+runmin,2,0,0.74366,0.23081,0.14572,0.0,0.0
+fresh_ood,trees,clip+runmin,2,1,0.7361,0.28815,0.20236,0.0,0.0
+fresh_ood,trees,clip+runmin,2,2,0.75287,0.31677,0.23564,0.0,0.0
+fresh_ood,trees,none,0,0,0.68286,0.22302,0.18996,0.32704,0.16679
+fresh_ood,trees,none,0,1,0.66969,0.20805,0.17616,0.34222,0.16381
+fresh_ood,trees,none,0,2,0.67574,0.19988,0.17043,0.36185,0.16157
+fresh_ood,trees,none,1,0,0.71797,0.24668,0.20811,0.37173,0.15124
+fresh_ood,trees,none,1,1,0.71293,0.2462,0.20162,0.39123,0.15249
+fresh_ood,trees,none,1,2,0.71594,0.23923,0.20812,0.39383,0.15137
+fresh_ood,trees,none,2,0,0.74366,0.24044,0.18494,0.37198,0.13333
+fresh_ood,trees,none,2,1,0.7361,0.24411,0.19876,0.38901,0.13769
+fresh_ood,trees,none,2,2,0.75287,0.25252,0.21986,0.40914,0.13495
+fresh_ood,trees +day,clip,0,0,0.67419,0.38978,0.34448,0.0,0.14627
+fresh_ood,trees +day,clip,0,1,0.6779,0.3814,0.33418,0.0,0.1403
+fresh_ood,trees +day,clip,0,2,0.67848,0.37837,0.32343,0.0,0.13769
+fresh_ood,trees +day,clip,1,0,0.71253,0.41768,0.35866,0.0,0.12525
+fresh_ood,trees +day,clip,1,1,0.71623,0.4262,0.37196,0.0,0.12848
+fresh_ood,trees +day,clip,1,2,0.71294,0.42453,0.36629,0.0,0.12488
+fresh_ood,trees +day,clip,2,0,0.74443,0.40905,0.33579,0.0,0.10896
+fresh_ood,trees +day,clip,2,1,0.74282,0.42199,0.35624,0.0,0.11741
+fresh_ood,trees +day,clip,2,2,0.75409,0.43728,0.37102,0.0,0.11294
+fresh_ood,trees +day,clip+runmin,0,0,0.67419,0.50709,0.47136,0.0,0.0
+fresh_ood,trees +day,clip+runmin,0,1,0.6779,0.50079,0.47126,0.0,0.0
+fresh_ood,trees +day,clip+runmin,0,2,0.67848,0.47789,0.43609,0.0,0.0
+fresh_ood,trees +day,clip+runmin,1,0,0.71253,0.50596,0.45938,0.0,0.0
+fresh_ood,trees +day,clip+runmin,1,1,0.71623,0.49482,0.4497,0.0,0.0
+fresh_ood,trees +day,clip+runmin,1,2,0.71294,0.49896,0.45191,0.0,0.0
+fresh_ood,trees +day,clip+runmin,2,0,0.74443,0.52503,0.48022,0.0,0.0
+fresh_ood,trees +day,clip+runmin,2,1,0.74282,0.50975,0.46191,0.0,0.0
+fresh_ood,trees +day,clip+runmin,2,2,0.75409,0.53928,0.49088,0.0,0.0
+fresh_ood,trees +day,none,0,0,0.67418,0.34371,0.34448,0.33778,0.14627
+fresh_ood,trees +day,none,0,1,0.67788,0.32486,0.33418,0.35963,0.1403
+fresh_ood,trees +day,none,0,2,0.67846,0.32996,0.32343,0.34556,0.13769
+fresh_ood,trees +day,none,1,0,0.71253,0.36752,0.35866,0.39148,0.12525
+fresh_ood,trees +day,none,1,1,0.71623,0.37934,0.37196,0.3879,0.12848
+fresh_ood,trees +day,none,1,2,0.71294,0.36941,0.36629,0.39852,0.12488
+fresh_ood,trees +day,none,2,0,0.74443,0.35916,0.33579,0.37938,0.10896
+fresh_ood,trees +day,none,2,1,0.74282,0.37717,0.35624,0.38593,0.11741
+fresh_ood,trees +day,none,2,2,0.75409,0.38472,0.37102,0.39333,0.11294
+test,GRU data-only,clip,0,0,0.85932,0.29234,0.30053,0.0,0.05547
+test,GRU data-only,clip,0,1,0.8655,0.07873,0.09179,0.0,0.09129
+test,GRU data-only,clip,0,2,0.85516,0.3726,0.33938,0.0,0.05323
+test,GRU data-only,clip,1,0,0.86344,0.33958,0.32579,0.0,0.05464
+test,GRU data-only,clip,1,1,0.86933,0.1173,0.09626,0.0,0.08474
+test,GRU data-only,clip,1,2,0.85054,0.39264,0.34944,0.0,0.04685
+test,GRU data-only,clip,2,0,0.84506,0.41508,0.36793,0.0,0.04876
+test,GRU data-only,clip,2,1,0.8581,0.24689,0.20585,0.0,0.06426
+test,GRU data-only,clip,2,2,0.84893,0.43467,0.38949,0.0,0.03151
+test,GRU data-only,clip+runmin,0,0,0.85932,-0.50871,-0.28234,0.0,0.0
+test,GRU data-only,clip+runmin,0,1,0.8655,-1.06417,-0.74439,0.0,0.0
+test,GRU data-only,clip+runmin,0,2,0.85516,-0.23505,-0.10226,0.0,0.0
+test,GRU data-only,clip+runmin,1,0,0.86344,-0.38207,-0.19242,0.0,0.0
+test,GRU data-only,clip+runmin,1,1,0.86933,-1.04646,-0.7458,0.0,0.0
+test,GRU data-only,clip+runmin,1,2,0.85054,-0.15325,-0.0604,0.0,0.0
+test,GRU data-only,clip+runmin,2,0,0.84506,-0.02907,0.08733,0.0,0.0
+test,GRU data-only,clip+runmin,2,1,0.8581,-0.6073,-0.36546,0.0,0.0
+test,GRU data-only,clip+runmin,2,2,0.84893,0.11126,0.17813,0.0,0.0
+test,GRU data-only,none,0,0,0.85837,0.30515,0.30053,0.2921,0.05547
+test,GRU data-only,none,0,1,0.86441,0.11254,0.09179,0.28519,0.09129
+test,GRU data-only,none,0,2,0.85258,0.37787,0.33938,0.23926,0.05323
+test,GRU data-only,none,1,0,0.86276,0.34902,0.32579,0.28757,0.05464
+test,GRU data-only,none,1,1,0.86865,0.15794,0.09187,0.27745,0.08491
+test,GRU data-only,none,1,2,0.84914,0.39687,0.34944,0.24,0.04685
+test,GRU data-only,none,2,0,0.84425,0.40651,0.36793,0.27004,0.04876
+test,GRU data-only,none,2,1,0.8577,0.27662,0.20585,0.29852,0.06426
+test,GRU data-only,none,2,2,0.8482,0.43253,0.38949,0.21695,0.03151
+test,GRU data-only +day,clip,0,0,0.84803,0.43222,0.39617,0.0,0.0301
+test,GRU data-only +day,clip,0,1,0.86303,0.30657,0.33331,0.0,0.05274
+test,GRU data-only +day,clip,0,2,0.85361,0.53469,0.5014,0.0,0.05274
+test,GRU data-only +day,clip,1,0,0.84375,0.4771,0.43124,0.0,0.0209
+test,GRU data-only +day,clip,1,1,0.86677,0.36476,0.36497,0.0,0.04552
+test,GRU data-only +day,clip,1,2,0.86298,0.51184,0.48638,0.0,0.04395
+test,GRU data-only +day,clip,2,0,0.81462,0.48189,0.43972,0.0,0.01468
+test,GRU data-only +day,clip,2,1,0.86115,0.48657,0.45834,0.0,0.03466
+test,GRU data-only +day,clip,2,2,0.86246,0.48549,0.47445,0.0,0.02952
+test,GRU data-only +day,clip+runmin,0,0,0.84803,0.00137,0.11051,0.0,0.0
+test,GRU data-only +day,clip+runmin,0,1,0.86303,-0.03926,0.08652,0.0,0.0
+test,GRU data-only +day,clip+runmin,0,2,0.85361,0.1912,0.27599,0.0,0.0
+test,GRU data-only +day,clip+runmin,1,0,0.84375,0.16383,0.2331,0.0,0.0
+test,GRU data-only +day,clip+runmin,1,1,0.86677,0.04836,0.1545,0.0,0.0
+test,GRU data-only +day,clip+runmin,1,2,0.86298,0.23632,0.30919,0.0,0.0
+test,GRU data-only +day,clip+runmin,2,0,0.81462,0.34226,0.38508,0.0,0.0
+test,GRU data-only +day,clip+runmin,2,1,0.86115,0.29763,0.35508,0.0,0.0
+test,GRU data-only +day,clip+runmin,2,2,0.86246,0.2675,0.33495,0.0,0.0
+test,GRU data-only +day,none,0,0,0.84699,0.43471,0.39617,0.3163,0.0301
+test,GRU data-only +day,none,0,1,0.85727,0.32214,0.32826,0.32988,0.05274
+test,GRU data-only +day,none,0,2,0.85236,0.53022,0.5014,0.3284,0.05274
+test,GRU data-only +day,none,1,0,0.84307,0.4792,0.43124,0.3279,0.0209
+test,GRU data-only +day,none,1,1,0.86053,0.3853,0.36497,0.33251,0.04552
+test,GRU data-only +day,none,1,2,0.85988,0.52057,0.48638,0.30535,0.04395
+test,GRU data-only +day,none,2,0,0.81432,0.46126,0.43972,0.34519,0.01468
+test,GRU data-only +day,none,2,1,0.85749,0.49767,0.45834,0.28469,0.03466
+test,GRU data-only +day,none,2,2,0.85928,0.49866,0.47445,0.29012,0.02952
+test,GRU physics,clip,0,0,0.85679,0.33614,0.3582,0.0,0.03607
+test,GRU physics,clip,0,1,0.86852,0.31589,0.314,0.0,0.04378
+test,GRU physics,clip,0,2,0.8392,0.36983,0.33909,0.0,0.03657
+test,GRU physics,clip,1,0,0.86262,0.3779,0.38678,0.0,0.03391
+test,GRU physics,clip,1,1,0.87305,0.31341,0.32051,0.0,0.03922
+test,GRU physics,clip,1,2,0.85089,0.32296,0.32343,0.0,0.03723
+test,GRU physics,clip,2,0,0.84973,0.41183,0.38173,0.0,0.0374
+test,GRU physics,clip,2,1,0.87244,0.36393,0.36421,0.0,0.03002
+test,GRU physics,clip,2,2,0.84671,0.36463,0.36362,0.0,0.03085
+test,GRU physics,clip+runmin,0,0,0.85679,-0.17695,-0.00247,0.0,0.0
+test,GRU physics,clip+runmin,0,1,0.86852,-0.06789,0.04306,0.0,0.0
+test,GRU physics,clip+runmin,0,2,0.8392,0.06999,0.21157,0.0,0.0
+test,GRU physics,clip+runmin,1,0,0.86262,-0.0123,0.13052,0.0,0.0
+test,GRU physics,clip+runmin,1,1,0.87305,-0.103,0.0229,0.0,0.0
+test,GRU physics,clip+runmin,1,2,0.85089,0.00897,0.17262,0.0,0.0
+test,GRU physics,clip+runmin,2,0,0.84973,0.1876,0.28096,0.0,0.0
+test,GRU physics,clip+runmin,2,1,0.87244,0.06214,0.16411,0.0,0.0
+test,GRU physics,clip+runmin,2,2,0.84671,0.13963,0.25688,0.0,0.0
+test,GRU physics,none,0,0,0.85645,0.32682,0.3582,0.04272,0.03607
+test,GRU physics,none,0,1,0.86578,0.29767,0.314,0.1163,0.04378
+test,GRU physics,none,0,2,0.83891,0.35878,0.33909,0.08247,0.03657
+test,GRU physics,none,1,0,0.86199,0.37052,0.38678,0.03663,0.03391
+test,GRU physics,none,1,1,0.87119,0.30162,0.32051,0.07325,0.03922
+test,GRU physics,none,1,2,0.85042,0.31487,0.32343,0.05539,0.03723
+test,GRU physics,none,2,0,0.84922,0.40639,0.38173,0.02181,0.0374
+test,GRU physics,none,2,1,0.87203,0.35442,0.36421,0.04502,0.03002
+test,GRU physics,none,2,2,0.8462,0.35967,0.36362,0.03078,0.03085
+test,GRU physics +day,clip,0,0,0.85427,0.46283,0.44579,0.0,0.01866
+test,GRU physics +day,clip,0,1,0.8602,0.29069,0.30803,0.0,0.04303
+test,GRU physics +day,clip,0,2,0.86388,0.56944,0.562,0.0,0.0296
+test,GRU physics +day,clip,1,0,0.84835,0.5204,0.48167,0.0,0.01227
+test,GRU physics +day,clip,1,1,0.86666,0.33236,0.33486,0.0,0.04428
+test,GRU physics +day,clip,1,2,0.86443,0.56123,0.56695,0.0,0.02139
+test,GRU physics +day,clip,2,0,0.8148,0.519,0.47192,0.0,0.00746
+test,GRU physics +day,clip,2,1,0.86202,0.40224,0.39174,0.0,0.03532
+test,GRU physics +day,clip,2,2,0.86326,0.52211,0.5334,0.0,0.01741
+test,GRU physics +day,clip+runmin,0,0,0.85427,0.15518,0.23991,0.0,0.0
+test,GRU physics +day,clip+runmin,0,1,0.8602,-0.02462,0.08865,0.0,0.0
+test,GRU physics +day,clip+runmin,0,2,0.86388,0.38951,0.45553,0.0,0.0
+test,GRU physics +day,clip+runmin,1,0,0.84835,0.36017,0.38316,0.0,0.0
+test,GRU physics +day,clip+runmin,1,1,0.86666,0.1323,0.21592,0.0,0.0
+test,GRU physics +day,clip+runmin,1,2,0.86443,0.41723,0.47656,0.0,0.0
+test,GRU physics +day,clip+runmin,2,0,0.8148,0.4595,0.46079,0.0,0.0
+test,GRU physics +day,clip+runmin,2,1,0.86202,0.31622,0.36152,0.0,0.0
+test,GRU physics +day,clip+runmin,2,2,0.86326,0.42648,0.47817,0.0,0.0
+test,GRU physics +day,none,0,0,0.85374,0.45733,0.44579,0.04247,0.01866
+test,GRU physics +day,none,0,1,0.85818,0.28064,0.30803,0.10198,0.04303
+test,GRU physics +day,none,0,2,0.85964,0.55893,0.562,0.10469,0.0296
+test,GRU physics +day,none,1,0,0.84808,0.51558,0.48167,0.03457,0.01227
+test,GRU physics +day,none,1,1,0.86508,0.32507,0.33486,0.09613,0.04428
+test,GRU physics +day,none,1,2,0.85896,0.55647,0.56695,0.07679,0.02139
+test,GRU physics +day,none,2,0,0.81468,0.51345,0.47192,0.02609,0.00746
+test,GRU physics +day,none,2,1,0.86142,0.39489,0.39174,0.08066,0.03532
+test,GRU physics +day,none,2,2,0.86005,0.52032,0.5334,0.03128,0.01741
+test,classical,none,0,0,-0.55122,-0.27567,-0.93556,0.30346,0.10622
+test,classical,none,1,0,-0.55122,-0.12689,-0.54584,0.10115,0.03541
+test,classical,none,2,0,-0.55122,-0.0525,-0.35099,0.0,0.0
+test,ridge,clip,0,0,0.74964,0.1704,0.2548,0.0,0.06393
+test,ridge,clip,0,1,0.74996,0.18308,0.26468,0.0,0.05945
+test,ridge,clip,0,2,0.75182,0.17632,0.26026,0.0,0.05871
+test,ridge,clip,1,0,0.63798,0.34045,0.34017,0.0,0.03541
+test,ridge,clip,1,1,0.63798,0.34504,0.34266,0.0,0.03093
+test,ridge,clip,1,2,0.64113,0.34174,0.34192,0.0,0.03375
+test,ridge,clip,2,0,0.39579,0.28513,0.25115,0.0,0.01451
+test,ridge,clip,2,1,0.39547,0.28306,0.24878,0.0,0.00829
+test,ridge,clip,2,2,0.39802,0.28328,0.24945,0.0,0.01244
+test,ridge,clip+runmin,0,0,0.74964,-0.26643,-0.05507,0.0,0.0
+test,ridge,clip+runmin,0,1,0.74996,-0.23685,-0.02852,0.0,0.0
+test,ridge,clip+runmin,0,2,0.75182,-0.2361,-0.03172,0.0,0.0
+test,ridge,clip+runmin,1,0,0.63798,0.13138,0.26056,0.0,0.0
+test,ridge,clip+runmin,1,1,0.63798,0.14518,0.26925,0.0,0.0
+test,ridge,clip+runmin,1,2,0.64113,0.14407,0.26701,0.0,0.0
+test,ridge,clip+runmin,2,0,0.39579,0.23415,0.28126,0.0,0.0
+test,ridge,clip+runmin,2,1,0.39547,0.23425,0.27723,0.0,0.0
+test,ridge,clip+runmin,2,2,0.39802,0.23082,0.27475,0.0,0.0
+test,ridge,none,0,0,0.5434,0.1723,0.2548,0.32173,0.06393
+test,ridge,none,0,1,0.53816,0.18386,0.26468,0.32988,0.05945
+test,ridge,none,0,2,0.53889,0.17836,0.26026,0.3242,0.05871
+test,ridge,none,1,0,0.57153,0.33481,0.34017,0.28757,0.03541
+test,ridge,none,1,1,0.57072,0.34017,0.34266,0.2837,0.03093
+test,ridge,none,1,2,0.57286,0.33713,0.34192,0.28955,0.03375
+test,ridge,none,2,0,0.38886,0.27499,0.25115,0.27605,0.01451
+test,ridge,none,2,1,0.38934,0.27447,0.24878,0.25819,0.00829
+test,ridge,none,2,2,0.39129,0.27413,0.24945,0.2842,0.01244
+test,ridge +day,clip,0,0,0.756,0.22257,0.31839,0.0,0.05124
+test,ridge +day,clip,0,1,0.75682,0.23532,0.32864,0.0,0.04577
+test,ridge +day,clip,0,2,0.75832,0.22834,0.32398,0.0,0.04453
+test,ridge +day,clip,1,0,0.64467,0.37493,0.39119,0.0,0.02919
+test,ridge +day,clip,1,1,0.64531,0.37959,0.39463,0.0,0.0233
+test,ridge +day,clip,1,2,0.64783,0.37496,0.39226,0.0,0.02595
+test,ridge +day,clip,2,0,0.40245,0.31476,0.29831,0.0,0.01335
+test,ridge +day,clip,2,1,0.40269,0.3124,0.29627,0.0,0.00539
+test,ridge +day,clip,2,2,0.40465,0.31077,0.295,0.0,0.01103
+test,ridge +day,clip+runmin,0,0,0.756,-0.0376,0.13563,0.0,0.0
+test,ridge +day,clip+runmin,0,1,0.75682,-0.01138,0.15781,0.0,0.0
+test,ridge +day,clip+runmin,0,2,0.75832,-0.01184,0.15603,0.0,0.0
+test,ridge +day,clip+runmin,1,0,0.64467,0.26583,0.36397,0.0,0.0
+test,ridge +day,clip+runmin,1,1,0.64531,0.27842,0.37148,0.0,0.0
+test,ridge +day,clip+runmin,1,2,0.64783,0.27281,0.36713,0.0,0.0
+test,ridge +day,clip+runmin,2,0,0.40245,0.29711,0.32779,0.0,0.0
+test,ridge +day,clip+runmin,2,1,0.40269,0.2963,0.32058,0.0,0.0
+test,ridge +day,clip+runmin,2,2,0.40465,0.29312,0.32041,0.0,0.0
+test,ridge +day,none,0,0,0.54724,0.22662,0.31839,0.32099,0.05124
+test,ridge +day,none,0,1,0.5418,0.23753,0.32864,0.32988,0.04577
+test,ridge +day,none,0,2,0.5426,0.2318,0.32398,0.32148,0.04453
+test,ridge +day,none,1,0,0.57729,0.37053,0.39119,0.29465,0.02919
+test,ridge +day,none,1,1,0.57689,0.37538,0.39463,0.2884,0.0233
+test,ridge +day,none,1,2,0.57861,0.37123,0.39226,0.29136,0.02595
+test,ridge +day,none,2,0,0.39531,0.30512,0.29831,0.28971,0.01335
+test,ridge +day,none,2,1,0.3963,0.30406,0.29627,0.26461,0.00539
+test,ridge +day,none,2,2,0.39769,0.30234,0.295,0.29827,0.01103
+test,trees,clip,0,0,0.84138,0.31638,0.3308,0.0,0.12612
+test,trees,clip,0,1,0.83413,0.33345,0.34157,0.0,0.13035
+test,trees,clip,0,2,0.83859,0.30634,0.33118,0.0,0.13134
+test,trees,clip,1,0,0.8435,0.34403,0.3482,0.0,0.1136
+test,trees,clip,1,1,0.84165,0.33667,0.35049,0.0,0.11924
+test,trees,clip,1,2,0.84335,0.3451,0.3564,0.0,0.11949
+test,trees,clip,2,0,0.83776,0.35653,0.34913,0.0,0.09917
+test,trees,clip,2,1,0.83879,0.35391,0.35339,0.0,0.10506
+test,trees,clip,2,2,0.83898,0.36749,0.36624,0.0,0.10224
+test,trees,clip+runmin,0,0,0.84138,-0.75907,-0.50645,0.0,0.0
+test,trees,clip+runmin,0,1,0.83413,-0.77723,-0.50884,0.0,0.0
+test,trees,clip+runmin,0,2,0.83859,-0.71226,-0.46339,0.0,0.0
+test,trees,clip+runmin,1,0,0.8435,-0.51548,-0.29727,0.0,0.0
+test,trees,clip+runmin,1,1,0.84165,-0.56717,-0.3415,0.0,0.0
+test,trees,clip+runmin,1,2,0.84335,-0.47111,-0.26852,0.0,0.0
+test,trees,clip+runmin,2,0,0.83776,-0.34613,-0.14379,0.0,0.0
+test,trees,clip+runmin,2,1,0.83879,-0.30245,-0.11043,0.0,0.0
+test,trees,clip+runmin,2,2,0.83898,-0.285,-0.09971,0.0,0.0
+test,trees,none,0,0,0.84129,0.36353,0.3308,0.28691,0.12612
+test,trees,none,0,1,0.83408,0.35834,0.34157,0.27358,0.13035
+test,trees,none,0,2,0.83853,0.34758,0.33118,0.26642,0.13134
+test,trees,none,1,0,0.8435,0.38476,0.3482,0.25309,0.1136
+test,trees,none,1,1,0.84164,0.37794,0.35049,0.2465,0.11924
+test,trees,none,1,2,0.84334,0.3872,0.3564,0.25243,0.11949
+test,trees,none,2,0,0.83776,0.39111,0.34913,0.25671,0.09917
+test,trees,none,2,1,0.83879,0.39093,0.35339,0.25984,0.10506
+test,trees,none,2,2,0.83898,0.39619,0.36624,0.26765,0.10224
+test,trees +day,clip,0,0,0.84718,0.42184,0.46441,0.0,0.10522
+test,trees +day,clip,0,1,0.84188,0.44983,0.48485,0.0,0.11318
+test,trees +day,clip,0,2,0.84845,0.41998,0.45682,0.0,0.1092
+test,trees +day,clip,1,0,0.84841,0.45048,0.47059,0.0,0.09884
+test,trees +day,clip,1,1,0.84869,0.45417,0.48979,0.0,0.1034
+test,trees +day,clip,1,2,0.85007,0.43046,0.47288,0.0,0.10249
+test,trees +day,clip,2,0,0.84333,0.4691,0.47375,0.0,0.08449
+test,trees +day,clip,2,1,0.84345,0.47398,0.48598,0.0,0.09287
+test,trees +day,clip,2,2,0.84281,0.46223,0.48457,0.0,0.08972
+test,trees +day,clip+runmin,0,0,0.84718,0.06204,0.19595,0.0,0.0
+test,trees +day,clip+runmin,0,1,0.84188,0.10025,0.24075,0.0,0.0
+test,trees +day,clip+runmin,0,2,0.84845,0.09254,0.2184,0.0,0.0
+test,trees +day,clip+runmin,1,0,0.84841,0.13129,0.24231,0.0,0.0
+test,trees +day,clip+runmin,1,1,0.84869,0.11842,0.24092,0.0,0.0
+test,trees +day,clip+runmin,1,2,0.85007,0.13085,0.25177,0.0,0.0
+test,trees +day,clip+runmin,2,0,0.84333,0.22369,0.32344,0.0,0.0
+test,trees +day,clip+runmin,2,1,0.84345,0.24949,0.35126,0.0,0.0
+test,trees +day,clip+runmin,2,2,0.84281,0.2536,0.35387,0.0,0.0
+test,trees +day,none,0,0,0.84709,0.47375,0.46441,0.26938,0.10522
+test,trees +day,none,0,1,0.8418,0.48827,0.48485,0.28,0.11318
+test,trees +day,none,0,2,0.8484,0.47162,0.45682,0.26543,0.1092
+test,trees +day,none,1,0,0.8484,0.49331,0.47059,0.24971,0.09884
+test,trees +day,none,1,1,0.84868,0.5042,0.48979,0.24741,0.1034
+test,trees +day,none,1,2,0.85007,0.48469,0.47288,0.25317,0.10249
+test,trees +day,none,2,0,0.84333,0.49463,0.47375,0.24626,0.08449
+test,trees +day,none,2,1,0.84345,0.50813,0.48598,0.24329,0.09287
+test,trees +day,none,2,2,0.84281,0.49757,0.48457,0.25251,0.08972
+test_ood,GRU data-only,clip,0,0,0.78826,0.21627,0.10619,0.0,0.08022
+test_ood,GRU data-only,clip,0,1,0.82376,0.18419,0.04443,0.0,0.11716
+test_ood,GRU data-only,clip,0,2,0.76355,0.24064,0.13605,0.0,0.07425
+test_ood,GRU data-only,clip,1,0,0.80383,0.24645,0.13367,0.0,0.08246
+test_ood,GRU data-only,clip,1,1,0.83312,0.19333,0.06231,0.0,0.11343
+test_ood,GRU data-only,clip,1,2,0.74672,0.23385,0.12954,0.0,0.06692
+test_ood,GRU data-only,clip,2,0,0.80347,0.29163,0.18633,0.0,0.07736
+test_ood,GRU data-only,clip,2,1,0.83468,0.23668,0.11266,0.0,0.0893
+test_ood,GRU data-only,clip,2,2,0.77857,0.22585,0.12804,0.0,0.04739
+test_ood,GRU data-only,clip+runmin,0,0,0.78826,-0.20505,-0.27145,0.0,0.0
+test_ood,GRU data-only,clip+runmin,0,1,0.82376,-0.60888,-0.71899,0.0,0.0
+test_ood,GRU data-only,clip+runmin,0,2,0.76355,0.03875,-0.03187,0.0,0.0
+test_ood,GRU data-only,clip+runmin,1,0,0.80383,-0.09046,-0.15734,0.0,0.0
+test_ood,GRU data-only,clip+runmin,1,1,0.83312,-0.51861,-0.6067,0.0,0.0
+test_ood,GRU data-only,clip+runmin,1,2,0.74672,0.03361,-0.05247,0.0,0.0
+test_ood,GRU data-only,clip+runmin,2,0,0.80347,0.16971,0.09993,0.0,0.0
+test_ood,GRU data-only,clip+runmin,2,1,0.83468,-0.29145,-0.33829,0.0,0.0
+test_ood,GRU data-only,clip+runmin,2,2,0.77857,0.15861,0.08051,0.0,0.0
+test_ood,GRU data-only,none,0,0,0.78767,0.20445,0.10619,0.36185,0.08022
+test_ood,GRU data-only,none,0,1,0.82351,0.16467,0.04443,0.27148,0.11716
+test_ood,GRU data-only,none,0,2,0.76326,0.22554,0.13605,0.23519,0.07425
+test_ood,GRU data-only,none,1,0,0.80355,0.23612,0.13367,0.38864,0.08246
+test_ood,GRU data-only,none,1,1,0.83295,0.18129,0.06231,0.31494,0.11343
+test_ood,GRU data-only,none,1,2,0.7465,0.21978,0.12954,0.31198,0.06692
+test_ood,GRU data-only,none,2,0,0.8032,0.26943,0.18633,0.36704,0.07736
+test_ood,GRU data-only,none,2,1,0.83461,0.22147,0.11266,0.43049,0.0893
+test_ood,GRU data-only,none,2,2,0.77842,0.21282,0.12804,0.30346,0.04739
+test_ood,GRU data-only +day,clip,0,0,0.79575,0.3739,0.28882,0.0,0.03507
+test_ood,GRU data-only +day,clip,0,1,0.83352,0.35749,0.27013,0.0,0.07201
+test_ood,GRU data-only +day,clip,0,2,0.81303,0.4114,0.30267,0.0,0.06978
+test_ood,GRU data-only +day,clip,1,0,0.80219,0.37863,0.29361,0.0,0.02836
+test_ood,GRU data-only +day,clip,1,1,0.80952,0.34706,0.26986,0.0,0.06157
+test_ood,GRU data-only +day,clip,1,2,0.80531,0.39847,0.29753,0.0,0.05597
+test_ood,GRU data-only +day,clip,2,0,0.80897,0.38319,0.28441,0.0,0.01679
+test_ood,GRU data-only +day,clip,2,1,0.80812,0.37674,0.30682,0.0,0.04789
+test_ood,GRU data-only +day,clip,2,2,0.80985,0.36587,0.28325,0.0,0.03607
+test_ood,GRU data-only +day,clip+runmin,0,0,0.79575,0.12207,0.07629,0.0,0.0
+test_ood,GRU data-only +day,clip+runmin,0,1,0.83352,0.13715,0.07514,0.0,0.0
+test_ood,GRU data-only +day,clip+runmin,0,2,0.81303,0.34084,0.26107,0.0,0.0
+test_ood,GRU data-only +day,clip+runmin,1,0,0.80219,0.28771,0.23897,0.0,0.0
+test_ood,GRU data-only +day,clip+runmin,1,1,0.80952,0.12632,0.06951,0.0,0.0
+test_ood,GRU data-only +day,clip+runmin,1,2,0.80531,0.34534,0.26741,0.0,0.0
+test_ood,GRU data-only +day,clip+runmin,2,0,0.80897,0.36239,0.29855,0.0,0.0
+test_ood,GRU data-only +day,clip+runmin,2,1,0.80812,0.25147,0.19976,0.0,0.0
+test_ood,GRU data-only +day,clip+runmin,2,2,0.80985,0.33683,0.27222,0.0,0.0
+test_ood,GRU data-only +day,none,0,0,0.79543,0.35467,0.28882,0.44259,0.03507
+test_ood,GRU data-only +day,none,0,1,0.83199,0.35435,0.27013,0.33852,0.07201
+test_ood,GRU data-only +day,none,0,2,0.81298,0.36519,0.30267,0.41741,0.06978
+test_ood,GRU data-only +day,none,1,0,0.80191,0.35204,0.29361,0.46074,0.02836
+test_ood,GRU data-only +day,none,1,1,0.80785,0.34667,0.26986,0.34926,0.06157
+test_ood,GRU data-only +day,none,1,2,0.80495,0.37238,0.29753,0.40963,0.05597
+test_ood,GRU data-only +day,none,2,0,0.80882,0.32742,0.28441,0.50741,0.01679
+test_ood,GRU data-only +day,none,2,1,0.80671,0.37013,0.30682,0.40111,0.04789
+test_ood,GRU data-only +day,none,2,2,0.80908,0.35324,0.28325,0.37753,0.03607
+test_ood,GRU physics,clip,0,0,0.79314,0.26466,0.17306,0.0,0.04067
+test_ood,GRU physics,clip,0,1,0.82286,0.31099,0.21201,0.0,0.04403
+test_ood,GRU physics,clip,0,2,0.81797,0.31489,0.20354,0.0,0.03657
+test_ood,GRU physics,clip,1,0,0.81022,0.27663,0.17753,0.0,0.04639
+test_ood,GRU physics,clip,1,1,0.81991,0.2801,0.18905,0.0,0.04341
+test_ood,GRU physics,clip,1,2,0.811,0.28234,0.18252,0.0,0.03955
+test_ood,GRU physics,clip,2,0,0.81971,0.29456,0.19187,0.0,0.05622
+test_ood,GRU physics,clip,2,1,0.82806,0.26383,0.18388,0.0,0.03507
+test_ood,GRU physics,clip,2,2,0.81128,0.27247,0.18659,0.0,0.03346
+test_ood,GRU physics,clip+runmin,0,0,0.79314,0.13658,0.08535,0.0,0.0
+test_ood,GRU physics,clip+runmin,0,1,0.82286,0.17803,0.10607,0.0,0.0
+test_ood,GRU physics,clip+runmin,0,2,0.81797,0.20171,0.15783,0.0,0.0
+test_ood,GRU physics,clip+runmin,1,0,0.81022,0.23726,0.18888,0.0,0.0
+test_ood,GRU physics,clip+runmin,1,1,0.81991,0.09694,0.01699,0.0,0.0
+test_ood,GRU physics,clip+runmin,1,2,0.811,0.15124,0.12361,0.0,0.0
+test_ood,GRU physics,clip+runmin,2,0,0.81971,0.31059,0.26312,0.0,0.0
+test_ood,GRU physics,clip+runmin,2,1,0.82806,0.09497,0.0355,0.0,0.0
+test_ood,GRU physics,clip+runmin,2,2,0.81128,0.18151,0.15111,0.0,0.0
+test_ood,GRU physics,none,0,0,0.79309,0.26071,0.17306,0.02037,0.04067
+test_ood,GRU physics,none,0,1,0.82269,0.30594,0.21201,0.03,0.04403
+test_ood,GRU physics,none,0,2,0.81787,0.30967,0.20354,0.03222,0.03657
+test_ood,GRU physics,none,1,0,0.8101,0.27223,0.17753,0.02827,0.04639
+test_ood,GRU physics,none,1,1,0.81966,0.27643,0.18905,0.04383,0.04341
+test_ood,GRU physics,none,1,2,0.81081,0.27883,0.18252,0.02506,0.03955
+test_ood,GRU physics,none,2,0,0.81953,0.29003,0.19187,0.04049,0.05622
+test_ood,GRU physics,none,2,1,0.82795,0.25961,0.18388,0.05568,0.03507
+test_ood,GRU physics,none,2,2,0.81104,0.2701,0.18659,0.02086,0.03346
+test_ood,GRU physics +day,clip,0,0,0.81921,0.37742,0.30208,0.0,0.02015
+test_ood,GRU physics +day,clip,0,1,0.7994,0.41843,0.33285,0.0,0.04739
+test_ood,GRU physics +day,clip,0,2,0.82306,0.38206,0.27685,0.0,0.03806
+test_ood,GRU physics +day,clip,1,0,0.8244,0.39124,0.31274,0.0,0.01269
+test_ood,GRU physics +day,clip,1,1,0.80756,0.41575,0.338,0.0,0.05398
+test_ood,GRU physics +day,clip,1,2,0.80871,0.40206,0.31024,0.0,0.024
+test_ood,GRU physics +day,clip,2,0,0.81867,0.38931,0.29668,0.0,0.00721
+test_ood,GRU physics +day,clip,2,1,0.82529,0.42326,0.35968,0.0,0.03881
+test_ood,GRU physics +day,clip,2,2,0.82481,0.38687,0.30841,0.0,0.01642
+test_ood,GRU physics +day,clip+runmin,0,0,0.81921,0.20637,0.162,0.0,0.0
+test_ood,GRU physics +day,clip+runmin,0,1,0.7994,0.37422,0.30884,0.0,0.0
+test_ood,GRU physics +day,clip+runmin,0,2,0.82306,0.38727,0.30441,0.0,0.0
+test_ood,GRU physics +day,clip+runmin,1,0,0.8244,0.34645,0.29163,0.0,0.0
+test_ood,GRU physics +day,clip+runmin,1,1,0.80756,0.33958,0.27119,0.0,0.0
+test_ood,GRU physics +day,clip+runmin,1,2,0.80871,0.40424,0.33118,0.0,0.0
+test_ood,GRU physics +day,clip+runmin,2,0,0.81867,0.40159,0.33304,0.0,0.0
+test_ood,GRU physics +day,clip+runmin,2,1,0.82529,0.38637,0.32528,0.0,0.0
+test_ood,GRU physics +day,clip+runmin,2,2,0.82481,0.38567,0.32459,0.0,0.0
+test_ood,GRU physics +day,none,0,0,0.81905,0.3717,0.30208,0.03296,0.02015
+test_ood,GRU physics +day,none,0,1,0.7987,0.4133,0.33285,0.08963,0.04739
+test_ood,GRU physics +day,none,0,2,0.82209,0.37381,0.27685,0.05519,0.03806
+test_ood,GRU physics +day,none,1,0,0.82432,0.38513,0.31274,0.03049,0.01269
+test_ood,GRU physics +day,none,1,1,0.80701,0.41141,0.338,0.0963,0.05398
+test_ood,GRU physics +day,none,1,2,0.80738,0.39879,0.31024,0.04926,0.024
+test_ood,GRU physics +day,none,2,0,0.81862,0.3818,0.29668,0.04444,0.00721
+test_ood,GRU physics +day,none,2,1,0.82506,0.41843,0.35968,0.09914,0.03881
+test_ood,GRU physics +day,none,2,2,0.82389,0.38613,0.30841,0.0279,0.01642
+test_ood,classical,none,0,0,-1.4217,-1.254,-2.06245,0.60148,0.29478
+test_ood,classical,none,1,0,-1.4217,-0.43741,-0.98555,0.20049,0.09826
+test_ood,classical,none,2,0,-1.4217,-0.02911,-0.4471,0.0,0.0
+test_ood,ridge,clip,0,0,0.63244,0.3016,0.208,0.0,0.0709
+test_ood,ridge,clip,0,1,0.63538,0.30598,0.21458,0.0,0.06642
+test_ood,ridge,clip,0,2,0.63453,0.30273,0.20904,0.0,0.06567
+test_ood,ridge,clip,1,0,0.54547,0.33717,0.26673,0.0,0.03806
+test_ood,ridge,clip,1,1,0.54989,0.34112,0.27082,0.0,0.0347
+test_ood,ridge,clip,1,2,0.54854,0.3404,0.26897,0.0,0.03644
+test_ood,ridge,clip,2,0,0.29292,0.23792,0.19729,0.0,0.01517
+test_ood,ridge,clip,2,1,0.29941,0.23711,0.19929,0.0,0.00709
+test_ood,ridge,clip,2,2,0.29797,0.23888,0.19929,0.0,0.01107
+test_ood,ridge,clip+runmin,0,0,0.63244,0.03246,-0.02094,0.0,0.0
+test_ood,ridge,clip+runmin,0,1,0.63538,0.05779,0.01026,0.0,0.0
+test_ood,ridge,clip+runmin,0,2,0.63453,0.0549,0.00711,0.0,0.0
+test_ood,ridge,clip+runmin,1,0,0.54547,0.22504,0.22278,0.0,0.0
+test_ood,ridge,clip+runmin,1,1,0.54989,0.24095,0.23775,0.0,0.0
+test_ood,ridge,clip+runmin,1,2,0.54854,0.23248,0.23073,0.0,0.0
+test_ood,ridge,clip+runmin,2,0,0.29292,0.22585,0.23421,0.0,0.0
+test_ood,ridge,clip+runmin,2,1,0.29941,0.22986,0.23783,0.0,0.0
+test_ood,ridge,clip+runmin,2,2,0.29797,0.22723,0.23453,0.0,0.0
+test_ood,ridge,none,0,0,0.57194,0.28573,0.208,0.40519,0.0709
+test_ood,ridge,none,0,1,0.57074,0.28735,0.21458,0.41519,0.06642
+test_ood,ridge,none,0,2,0.57108,0.28417,0.20904,0.42407,0.06567
+test_ood,ridge,none,1,0,0.53276,0.32486,0.26673,0.39,0.03806
+test_ood,ridge,none,1,1,0.53637,0.32894,0.27082,0.39025,0.0347
+test_ood,ridge,none,1,2,0.53532,0.32816,0.26897,0.4058,0.03644
+test_ood,ridge,none,2,0,0.29223,0.22657,0.19729,0.39975,0.01517
+test_ood,ridge,none,2,1,0.29865,0.22823,0.19929,0.38025,0.00709
+test_ood,ridge,none,2,2,0.29725,0.2293,0.19929,0.40901,0.01107
+test_ood,ridge +day,clip,0,0,0.64044,0.36364,0.28542,0.0,0.05746
+test_ood,ridge +day,clip,0,1,0.64404,0.36858,0.29269,0.0,0.0556
+test_ood,ridge +day,clip,0,2,0.64242,0.36473,0.28604,0.0,0.05149
+test_ood,ridge +day,clip,1,0,0.55039,0.39389,0.33568,0.0,0.03172
+test_ood,ridge +day,clip,1,1,0.55536,0.39795,0.34058,0.0,0.0255
+test_ood,ridge +day,clip,1,2,0.55342,0.39664,0.33738,0.0,0.02836
+test_ood,ridge +day,clip,2,0,0.29383,0.29645,0.26289,0.0,0.01393
+test_ood,ridge +day,clip,2,1,0.30082,0.29534,0.26553,0.0,0.00473
+test_ood,ridge +day,clip,2,2,0.29944,0.29625,0.26452,0.0,0.00983
+test_ood,ridge +day,clip+runmin,0,0,0.64044,0.17648,0.12191,0.0,0.0
+test_ood,ridge +day,clip+runmin,0,1,0.64404,0.1989,0.14934,0.0,0.0
+test_ood,ridge +day,clip+runmin,0,2,0.64242,0.1869,0.13671,0.0,0.0
+test_ood,ridge +day,clip+runmin,1,0,0.55039,0.31754,0.29478,0.0,0.0
+test_ood,ridge +day,clip+runmin,1,1,0.55536,0.33179,0.30779,0.0,0.0
+test_ood,ridge +day,clip+runmin,1,2,0.55342,0.32405,0.30066,0.0,0.0
+test_ood,ridge +day,clip+runmin,2,0,0.29383,0.29382,0.27996,0.0,0.0
+test_ood,ridge +day,clip+runmin,2,1,0.30082,0.29006,0.27578,0.0,0.0
+test_ood,ridge +day,clip+runmin,2,2,0.29944,0.29373,0.27929,0.0,0.0
+test_ood,ridge +day,none,0,0,0.57812,0.34946,0.28542,0.39926,0.05746
+test_ood,ridge +day,none,0,1,0.57721,0.35047,0.29269,0.40926,0.0556
+test_ood,ridge +day,none,0,2,0.57697,0.34663,0.28604,0.42148,0.05149
+test_ood,ridge +day,none,1,0,0.537,0.38006,0.33568,0.39642,0.03172
+test_ood,ridge +day,none,1,1,0.54111,0.38424,0.34058,0.39827,0.0255
+test_ood,ridge +day,none,1,2,0.53955,0.38287,0.33738,0.41012,0.02836
+test_ood,ridge +day,none,2,0,0.29312,0.2824,0.26289,0.4121,0.01393
+test_ood,ridge +day,none,2,1,0.30003,0.28409,0.26553,0.38728,0.00473
+test_ood,ridge +day,none,2,2,0.2987,0.28453,0.26452,0.42321,0.00983
+test_ood,trees,clip,0,0,0.74951,0.28114,0.175,0.0,0.16082
+test_ood,trees,clip,0,1,0.73271,0.25925,0.14399,0.0,0.16642
+test_ood,trees,clip,0,2,0.7468,0.27279,0.15608,0.0,0.17052
+test_ood,trees,clip,1,0,0.77119,0.27451,0.16369,0.0,0.14913
+test_ood,trees,clip,1,1,0.76625,0.26235,0.156,0.0,0.15025
+test_ood,trees,clip,1,2,0.77649,0.27417,0.16865,0.0,0.15498
+test_ood,trees,clip,2,0,0.78404,0.24299,0.13404,0.0,0.1245
+test_ood,trees,clip,2,1,0.78489,0.25878,0.15738,0.0,0.13197
+test_ood,trees,clip,2,2,0.79371,0.285,0.18225,0.0,0.13595
+test_ood,trees,clip+runmin,0,0,0.74951,0.06541,-0.00557,0.0,0.0
+test_ood,trees,clip+runmin,0,1,0.73271,0.06589,-0.00737,0.0,0.0
+test_ood,trees,clip+runmin,0,2,0.7468,0.09139,0.021,0.0,0.0
+test_ood,trees,clip+runmin,1,0,0.77119,-0.00236,-0.07024,0.0,0.0
+test_ood,trees,clip+runmin,1,1,0.76625,-0.08929,-0.16171,0.0,0.0
+test_ood,trees,clip+runmin,1,2,0.77649,-0.04104,-0.11026,0.0,0.0
+test_ood,trees,clip+runmin,2,0,0.78404,-0.05218,-0.09345,0.0,0.0
+test_ood,trees,clip+runmin,2,1,0.78489,-0.05745,-0.10947,0.0,0.0
+test_ood,trees,clip+runmin,2,2,0.79371,-0.0361,-0.08114,0.0,0.0
+test_ood,trees,none,0,0,0.7495,0.2518,0.175,0.31556,0.16082
+test_ood,trees,none,0,1,0.7327,0.23633,0.14399,0.34519,0.16642
+test_ood,trees,none,0,2,0.74679,0.25998,0.15608,0.34037,0.17052
+test_ood,trees,none,1,0,0.77119,0.26316,0.16369,0.33235,0.14913
+test_ood,trees,none,1,1,0.76625,0.26077,0.156,0.3416,0.15025
+test_ood,trees,none,1,2,0.77649,0.27107,0.16865,0.32296,0.15498
+test_ood,trees,none,2,0,0.78404,0.254,0.13404,0.32025,0.1245
+test_ood,trees,none,2,1,0.78489,0.26814,0.15738,0.31605,0.13197
+test_ood,trees,none,2,2,0.79371,0.28657,0.18225,0.33185,0.13595
+test_ood,trees +day,clip,0,0,0.75752,0.3571,0.26756,0.0,0.14142
+test_ood,trees +day,clip,0,1,0.74648,0.35589,0.25881,0.0,0.14552
+test_ood,trees +day,clip,0,2,0.75823,0.38168,0.28527,0.0,0.15149
+test_ood,trees +day,clip,1,0,0.77526,0.37347,0.28331,0.0,0.12624
+test_ood,trees +day,clip,1,1,0.77521,0.37583,0.29253,0.0,0.1357
+test_ood,trees +day,clip,1,2,0.78014,0.39017,0.30696,0.0,0.13781
+test_ood,trees +day,clip,2,0,0.78784,0.36581,0.2712,0.0,0.11157
+test_ood,trees +day,clip,2,1,0.7921,0.37984,0.29596,0.0,0.11803
+test_ood,trees +day,clip,2,2,0.79722,0.39771,0.31485,0.0,0.12164
+test_ood,trees +day,clip+runmin,0,0,0.75752,0.20748,0.12704,0.0,0.0
+test_ood,trees +day,clip+runmin,0,1,0.74648,0.24673,0.1775,0.0,0.0
+test_ood,trees +day,clip+runmin,0,2,0.75823,0.29392,0.23609,0.0,0.0
+test_ood,trees +day,clip+runmin,1,0,0.77526,0.21124,0.1404,0.0,0.0
+test_ood,trees +day,clip+runmin,1,1,0.77521,0.19987,0.12848,0.0,0.0
+test_ood,trees +day,clip+runmin,1,2,0.78014,0.23882,0.1749,0.0,0.0
+test_ood,trees +day,clip+runmin,2,0,0.78784,0.251,0.19944,0.0,0.0
+test_ood,trees +day,clip+runmin,2,1,0.7921,0.24765,0.18963,0.0,0.0
+test_ood,trees +day,clip+runmin,2,2,0.79722,0.27857,0.22858,0.0,0.0
+test_ood,trees +day,none,0,0,0.75751,0.3565,0.26756,0.33259,0.14142
+test_ood,trees +day,none,0,1,0.74647,0.32775,0.25881,0.33,0.14552
+test_ood,trees +day,none,0,2,0.75823,0.3708,0.28527,0.28481,0.15149
+test_ood,trees +day,none,1,0,0.77525,0.36895,0.28331,0.34691,0.12624
+test_ood,trees +day,none,1,1,0.77521,0.36593,0.29253,0.34062,0.1357
+test_ood,trees +day,none,1,2,0.78014,0.38661,0.30696,0.32296,0.13781
+test_ood,trees +day,none,2,0,0.78784,0.36379,0.2712,0.31679,0.11157
+test_ood,trees +day,none,2,1,0.7921,0.37999,0.29596,0.30605,0.11803
+test_ood,trees +day,none,2,2,0.79722,0.39388,0.31485,0.3237,0.12164

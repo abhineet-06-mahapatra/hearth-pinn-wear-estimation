@@ -32,6 +32,8 @@ This is a stress test, not a real carbon grade.
 | 2 | data-only network | 0.805 (0.028) | 0.235 (0.030) | 0.142 (0.039) | 37% | 7.1% |
 | 2 | physics-informed network | 0.820 (0.008) | 0.273 (0.015) | 0.187 (0.004) | 4% | 4.2% |
 
+**Later checks changed some of these conclusions: see `docs/findings_followup.md`.**
+
 ## What these results support
 1. **Neural networks beat the classical method everywhere.** The classical change estimate scores below "no change" on both sets (negative R2),
    and gets worse out of distribution. This is the strongest and clearest result.
