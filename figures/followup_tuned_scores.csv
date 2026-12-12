@@ -1,0 +1,7 @@
+split,model,skull,iso,wall
+fresh,"GRU physics +day, window 120",0.8382,0.3653,0.3414
+fresh,"GRU physics +day, window 60",0.8199,0.3347,0.2977
+fresh,trees +day,0.8006,0.4165,0.3971
+fresh_ood,"GRU physics +day, window 120",0.6963,0.2945,0.2639
+fresh_ood,"GRU physics +day, window 60",0.7555,0.3749,0.3444
+fresh_ood,trees +day,0.6763,0.3083,0.3088

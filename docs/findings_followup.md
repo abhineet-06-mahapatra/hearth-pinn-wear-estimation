@@ -66,3 +66,16 @@ distribution there was no such loss.
 - Impossible-value rates and clipping both use the true day-0 thicknesses (absolute = day 0 + predicted change). In a real
   furnace the day-0 skull is not known.
 - The GRU settings were chosen without the day input and were not tuned again with it.
+
+## Re-tuning the GRU with the day input
+`simulator/tune_with_day.py` (validation only, 2 seeds, rule fixed in advance: best mean R2, simpler within 0.01) tried five window and size settings with the day input. Mean validation R2 over the three targets: 60/32 0.60, 60/64 0.61, 60/128 0.63, 120/32 0.63, **120/64 0.68** (`figures/tune_with_day.csv`). The 120/64 setting won, but its two seeds disagreed a lot (wall R2 0.66 and 0.53).
+
+`simulator/followup_tuned.py` then scored it on the new furnaces. These had already been scored once, so this is a second look, not an untouched test. On days both windows can score (day 119 onwards, `figures/followup_tuned_scores.csv`):
+
+| R2 skull / 1150 C / wall | Fresh | Fresh OOD |
+|---|---|---|
+| GRU physics +day, window 120 | 0.84 / 0.37 / 0.34 | 0.70 / 0.30 / 0.26 |
+| GRU physics +day, window 60 | 0.82 / 0.34 / 0.30 | 0.76 / 0.38 / 0.34 |
+| Boosted trees +day | 0.80 / 0.42 / 0.40 | 0.68 / 0.31 / 0.31 |
+
+The validation gain did not carry over (slightly better in range, worse out of range), so the original window 60, hidden 64 setting was kept and the conclusions above stand.

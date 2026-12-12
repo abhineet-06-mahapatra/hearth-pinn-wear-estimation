@@ -51,6 +51,7 @@ I then added simpler models, gave every model the number of days since day 0, an
 
 - **Inside the training ranges the GRU is not shown to be better than boosted trees.** Outside them it holds up better, mainly on the skull.
 - **Clipping the outputs removes all impossible predictions**, so the loss constraints are not needed for that.
+- Re-tuning the GRU with the day input (longer window) won on validation but did not help on the new furnaces, so the original setting stays.
 - The higher in-range wall score from the constraints did not repeat on the new furnaces.
 - Losing two sensors barely mattered on the first test set but cost about 0.07 R² on the new in-range furnaces.
 
