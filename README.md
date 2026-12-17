@@ -55,9 +55,17 @@ I then added simpler models, gave every model the number of days since day 0, an
 - The higher in-range wall score from the constraints did not repeat on the new furnaces.
 - Losing two sensors barely mattered on the first test set but cost about 0.07 R² on the new in-range furnaces.
 
+## Does a heat-conduction loss help?
+
+The "physics" in the networks above is two inequality rules, so I also tried a loss built on the heat equation: the network proposes the thicknesses and the unknown material values, a steady heat-conduction model turns them into thermocouple readings, and the loss is the mismatch ([details](docs/findings_residual.md)). I tested it with all wear labels and with only 25% or 10% of furnaces labelled, and scored everything once on 50 new furnaces.
+
+**It did not reliably help.** With all labels it moved the 1150 °C and wall scores by +0.02 to +0.03, inside the noise. With few labels the scores depend mostly on which furnaces happen to be labelled, and one apparent gain (+0.2, on high-conductivity furnaces with 25% labels) did not show up at 10% or 100%. The reason is in the physics: a 10 cm change in wall thickness moves the thermal resistance by only a few percent, so the thermocouples cannot show it, and a loss cannot add information the sensors do not carry. The residual rules out errors of about 20 cm, not 10 cm.
+
+![What the heat-conduction residual can see](figures/identifiability.png)
+
 ## Limits
 
-One-dimensional wall slice. The ceramic conductivity, the hot-side heat transfer coefficient, the skull growth and melt rates and the heat capacities are assumptions (see `parameters.csv`, where every value is marked sourced or assumed). The simulated furnaces never reach end of life. Three seeds, 30 test furnaces. The classical method is a simple version of the industry approach, not a commercial one. The "physics" is two inequality constraints, not the heat equation. Absolute thicknesses, and so the share of impossible predictions, assume the day-0 values are known; in a real furnace the day-0 skull is not.
+One-dimensional wall slice. The ceramic conductivity, the hot-side heat transfer coefficient, the skull growth and melt rates and the heat capacities are assumptions (see `parameters.csv`, where every value is marked sourced or assumed). The simulated furnaces never reach end of life. Three seeds, 30 test furnaces. The classical method is a simple version of the industry approach, not a commercial one. The first physics-informed network uses two inequality constraints; the heat-equation version is tested separately and did not help. Absolute thicknesses, and so the share of impossible predictions, assume the day-0 values are known; in a real furnace the day-0 skull is not.
 
 ## Running it
 
@@ -68,6 +76,7 @@ python simulator/train_pinn.py              # the four-way comparison of the phy
 python simulator/sensor_dropout.py          # sensor-failure experiment
 python simulator/followup.py                     # follow-up models on validation furnaces
 python simulator/final_evaluation.py        # development run on validation furnaces
+python simulator/residual_experiment.py     # heat-conduction loss study (about 1.5 hours)
 python -m pytest tests -q
 ```
 
