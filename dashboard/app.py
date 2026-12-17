@@ -9,6 +9,7 @@ Pages
   Furnace replay    replay a simulated furnace day by day: thermocouple readings against the true wall
   Network what-if   blank thermocouples and watch the classical method and both networks react
   Simulate a furnace  your own wall: temperature profile, what moves the thermocouples, response to a hot-metal step
+  Heat-conduction loss  Week 12: what a heat-equation loss can and cannot see, and whether it helped (it did not reliably)
 
 EVERYTHING HERE IS SIMULATED. The app replays simulated histories; it is not a real-time monitor and has not been validated
 on a real furnace. It needs only numpy, pandas, scipy, plotly and streamlit (no PyTorch): the networks are stored as NumPy weights
@@ -37,6 +38,10 @@ METHODS = {"classical": ("Classical", GREY), "data-only network": ("Data-only ne
 TARGET_LABELS = ["Skull", "1150 °C distance", "Wall"]
 MET = ["skull_m", "skull_s", "iso_m", "iso_s", "wall_m", "wall_s", "bv_m", "bv_s", "rg_m", "rg_s"]
 SPLITS = {"test": "Test furnaces (30)", "test_ood": "Out-of-distribution furnaces (20)", "val": "Validation furnaces (30)"}
+LOSSES = {"data only": "#257de0", "rules": "#f47230", "residual": "#00b894", "rules + residual": "#6a4ce2"}
+LOSS_SYMBOLS = {"data only": "circle", "rules": "square", "residual": "triangle-up", "rules + residual": "diamond"}
+RES_SPLITS = {"fresh2": "New furnaces, training ranges (30)", "fresh2_ood": "New furnaces, higher carbon conductivity (20)",
+              "test": "Earlier test furnaces (30, already seen)", "test_ood": "Earlier out-of-distribution furnaces (20, already seen)"}
 
 st.set_page_config(page_title="Hearth wear estimation", page_icon="🔥", layout="wide")
 
@@ -59,6 +64,21 @@ def load_four_way():
     d = pd.read_csv(os.path.join(REPO, "figures", "pinn_scores.csv"), header=None, skiprows=3)
     d.columns = ["lam_bounds", "lam_mono"] + MET
     return d
+
+
+@st.cache_data
+def load_identifiability():
+    return pd.read_csv(os.path.join(REPO, "figures", "identifiability.csv"))
+
+
+@st.cache_data
+def load_residual_runs():
+    return pd.read_csv(os.path.join(REPO, "figures", "residual_final_runs.csv"))
+
+
+@st.cache_data
+def load_residual_intervals():
+    return pd.read_csv(os.path.join(REPO, "figures", "residual_final_intervals.csv"))
 
 
 @st.cache_data
@@ -182,6 +202,8 @@ def page_overview():
         "- **The physics terms remove most impossible predictions** (a negative skull, an isotherm outside the solid, a wall that grows back) at no cost in accuracy. "
         "A follow-up found that simply clipping the outputs removes all impossible values.\n"
         "- **Follow-up on new furnaces:** inside the training ranges the network is not shown to beat boosted trees given the elapsed days.\n"
+        "- **A loss built on the heat equation did not reliably help** (Week 12): it only rules out errors of about 20 cm, not the 10 cm that matter for the wall. "
+        "See the *Heat-conduction loss* page.\n"
         "- **They did not make the network more robust to thermocouple failure**: the three sensors are largely redundant, and TC3 alone is as informative as all three.")
     st.subheader("Hypotheses")
     st.dataframe(pd.DataFrame({
@@ -498,9 +520,87 @@ def page_simulate():
             st.caption("Move the slider away from zero to see the thermocouples respond.")
 
 
+# --------------------------------------------------------------------------- page: heat-conduction loss
+def page_residual():
+    st.title("Does a heat-conduction loss help?")
+    st.caption("Week 12: a loss built on the heat equation, tested with and without wear labels")
+    banner()
+    st.markdown(
+        "The first physics-informed network only knew two rules (no negative thickness, the wall cannot grow back). This test adds the **heat equation** itself. "
+        "The network proposes the skull, wall and 1150 °C distance, plus the material values the thermocouples do not give (within their literature ranges). "
+        "A steady heat-conduction model turns them into thermocouple readings, and the loss is the mismatch. "
+        "Because it needs no wear labels, it could in principle help when labels are rare, so each loss was also trained with only 25% or 10% of the furnaces labelled.")
+
+    st.subheader("1. What the heat equation can and cannot see")
+    ident = load_identifiability()
+    ident = ident[ident.n >= 10]
+    base = ident[ident.kind == "none"].iloc[0]
+    names = {"skull": "Skull", "wall": "Remaining wall", "iso": "1150 °C distance"}
+    cols = {"skull": ORANGE, "wall": BLUE, "iso": GREY}
+    show = st.multiselect("Quantity with a wrong proposed value", list(names), default=list(names), format_func=names.get)
+    fig = go.Figure()
+    for kind in show:
+        t = pd.concat([ident[ident.kind == kind], pd.DataFrame([base]).assign(error=0.0)]).sort_values("error")
+        fig.add_scatter(name=names[kind], x=t.error * 100, y=t.share_unseen * 100, mode="lines+markers", line=dict(color=cols[kind], width=2.5),
+                        marker=dict(size=8), hovertemplate="error %{x:+.0f} cm: unseen in %{y:.0f}% of windows")
+    fig.update_xaxes(title_text="error in the proposed value (cm)")
+    fig.update_layout(hovermode="closest")
+    st.plotly_chart(style(fig, 360, "windows where the loss cannot see the error (%)"), width="stretch")
+    st.caption("100 validation windows. For each wrong proposal the material values were chosen to make the loss as small as possible. If it can still be near zero, "
+               "the loss cannot correct that error. Errors of 10 cm or less are mostly invisible; errors of about 20 cm are seen. "
+               "A 10 cm wall change moves the total thermal resistance by only 2 to 10%, which is why the wall is hard. "
+               "Errors in the other direction (a negative wall change, say) mostly make the proposal impossible, which the bounds rule already catches.")
+
+    st.subheader("2. Did it help? Scored once on 50 new furnaces")
+    runs = load_residual_runs()
+    c1, c2, c3 = st.columns([2, 1, 1])
+    split = c1.radio("Furnaces", list(RES_SPLITS), format_func=RES_SPLITS.get, key="res_split")
+    k = c2.slider("Thermocouples failed", 0, 2, 0, key="res_k")
+    what = c3.radio("Score", ["1150 °C distance R²", "Wall R²", "Skull R²", "Impossible predictions"], key="res_what")
+    col = {"1150 °C distance R²": "iso", "Wall R²": "wall", "Skull R²": "skull", "Impossible predictions": "bounds_violation"}[what]
+    v = runs[(runs.split == split) & (runs.k_failed == k)]
+    fracs = sorted(v.frac.unique(), reverse=True)
+    xs = [f"{int(round(f * 100))}% labelled" for f in fracs]
+    fig = go.Figure()
+    for m, colr in LOSSES.items():
+        d = v[v.method == m]
+        mean = d.groupby("frac")[col].mean().reindex(fracs)
+        mult = 100 if col == "bounds_violation" else 1
+        for f in fracs:
+            pts = d[d.frac == f][col] * mult
+            fig.add_scatter(x=[f"{int(round(f * 100))}% labelled"] * len(pts), y=pts, mode="markers", marker=dict(color=colr, size=6, opacity=0.35),
+                            showlegend=False, hoverinfo="skip")
+        fig.add_scatter(name=m, x=xs, y=mean.values * mult, mode="lines+markers", line=dict(color=colr, width=2.5),
+                        marker=dict(size=9, symbol=LOSS_SYMBOLS[m]), hovertemplate="%{y:.2f}")
+    if col != "bounds_violation":
+        fig.add_hline(y=0, line_color="#7a7a7a", line_width=1)
+    st.plotly_chart(style(fig, 400, "% of windows" if col == "bounds_violation" else "R² of the change since day 0"), width="stretch")
+    st.caption("Lines are the mean of 3 seeds, dots are single seeds. With few labels the scores depend mostly on which furnaces happen to be labelled, so the seeds scatter widely.")
+
+    iv = load_residual_intervals()
+    iv = iv[iv.split == split]
+    if len(iv):
+        st.markdown("**Rules + residual minus rules** (average of 3 seeds, 95% interval from resampling furnaces). An interval that includes zero means no reliable difference.")
+        tab = iv.assign(**{"labels": (iv.frac * 100).round().astype(int).astype(str) + "%", "target": iv.target.map({"skull": "Skull", "iso": "1150 °C", "wall": "Wall"}),
+                           "difference": iv.r2_a_minus_b.map("{:+.3f}".format), "95% interval": [f"({a:+.3f}, {b:+.3f})" for a, b in zip(iv.low95, iv.high95)],
+                           "excludes zero": ((iv.low95 > 0) | (iv.high95 < 0)).map({True: "yes", False: "no"})})[
+            ["labels", "target", "difference", "95% interval", "excludes zero"]]
+        st.dataframe(tab, hide_index=True, width="stretch")
+
+    st.subheader("What this shows")
+    st.markdown(
+        "- **No reliable accuracy gain.** With all labels the residual moved the 1150 °C and wall scores by +0.02 to +0.03, and the intervals include zero. "
+        "Out of 18 comparisons on the new furnaces, 4 excluded zero and they point both ways.\n"
+        "- **The one big gain is not trusted.** High-conductivity furnaces with 25% labels improved by about +0.2, but every model scored below zero there and it did not repeat at 10% or 100% labels.\n"
+        "- **Rules, not the residual, remove impossible predictions.** The residual alone does not (32 to 64%).\n"
+        "- **Why:** the thermocouples carry too little information about the wall for any loss to recover it. Better sensing (a thermocouple in the ceramic or nearer the hot face) would help more than a better loss.")
+    st.caption("Everything is simulated. Details: docs/findings_residual.md in the repository.")
+
+
 # --------------------------------------------------------------------------- main
 PAGES = {"Overview": page_overview, "Results explorer": page_results, "Furnace replay": page_replay,
-         "Network what-if": page_whatif, "Simulate a furnace": page_simulate}
+         "Network what-if": page_whatif, "Simulate a furnace": page_simulate,
+         "Heat-conduction loss": page_residual}
 with st.sidebar:
     st.header("🔥 Hearth wear")
     page = st.radio("Page", list(PAGES), label_visibility="collapsed")

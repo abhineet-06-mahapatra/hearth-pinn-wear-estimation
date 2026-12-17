@@ -9,7 +9,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP = os.path.join(REPO, "dashboard", "app.py")
 sys.path.insert(0, os.path.join(REPO, "dashboard"))
 sys.path.insert(0, os.path.join(REPO, "simulator"))
-PAGES = ["Overview", "Results explorer", "Furnace replay", "Network what-if", "Simulate a furnace"]
+PAGES = ["Overview", "Results explorer", "Furnace replay", "Network what-if", "Simulate a furnace", "Heat-conduction loss"]
 
 
 def test_numpy_gru_matches_pytorch():
@@ -50,3 +50,17 @@ def test_replay_sample_has_only_unseen_furnaces():
     d = pd.read_csv(os.path.join(REPO, "dashboard", "replay_sample.csv"))
     assert set(d.split) <= {"test", "test_ood"}          # never a training or validation furnace
     assert d.groupby(["split", "scenario"]).day.nunique().eq(730).all()
+
+
+def test_heat_conduction_page_responds_to_its_controls():
+    st_testing = pytest.importorskip("streamlit.testing.v1")
+    at = st_testing.AppTest.from_file(APP, default_timeout=120)
+    at.run()
+    at.sidebar.radio[0].set_value("Heat-conduction loss").run()
+    assert not at.exception
+    for split in ("fresh2_ood", "test"):
+        at.radio(key="res_split").set_value(split).run()
+        assert not at.exception, [e.value for e in at.exception]
+    at.slider(key="res_k").set_value(2).run()
+    at.radio(key="res_what").set_value("Impossible predictions").run()
+    assert not at.exception, [e.value for e in at.exception]
