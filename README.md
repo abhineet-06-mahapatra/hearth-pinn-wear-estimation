@@ -89,3 +89,14 @@ The dashboard needs only `pip install -r dashboard/requirements.txt` and `python
 ## Licence and credit
 
 MIT licence. I built this with help from Claude (Anthropic) for code, experiments and drafting, and I'm the one responsible for the content.
+
+**Who did what.** Claude wrote most of the simulator, training and experiment code, the tests, the dashboard and the first drafts of the report and docs. I chose the topic and scope, decided which experiments to run (for example the heat-conduction loss), reviewed the results and am responsible for what is claimed. *(Edit this paragraph to say exactly which parts you wrote and checked yourself.)*
+
+## Reproduce the headline numbers
+
+```
+pip install -r requirements.txt
+python reproduce.py
+```
+
+This rebuilds the two headline tables from the saved per-run results, checks they match the committed tables, and runs the tests. It does not retrain anything, because the test furnaces were scored once and must not be reused. The same tests run automatically on every push (GitHub Actions).
