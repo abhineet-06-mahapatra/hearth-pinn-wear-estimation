@@ -215,6 +215,21 @@ def page_overview():
     st.subheader("How to use this dashboard")
     st.markdown("Pick a page in the sidebar. **Results explorer** shows every score. **Furnace replay** and **Network what-if** replay furnaces the "
                 "networks never saw. **Simulate a furnace** lets you build your own wall and see what moves the thermocouples.")
+    st.subheader("Known limits and next steps")
+    st.dataframe(pd.DataFrame({
+        "Limit": ["Weak wall estimate (R² about 0.34 on the one-shot test)",
+                  "Simplified physics (steady 1D heat flow, skull capped at 300 mm)",
+                  "No real furnace data; one simulator written by the same author",
+                  "Three thermocouples carry little information about the wall"],
+        "Planned check": ["Test a fourth thermocouple closer to the hot face or in the ceramic; predict total thermal resistance, which the sensors can see.",
+                          "Vary or remove the skull cap, add end-of-life furnaces, run sensitivity tests on the assumed values.",
+                          "Compare with published hearth temperature data; ask a refractory or ironmaking engineer to review the physics.",
+                          "Sensor-layout study (where a fourth sensor adds most)."],
+        "Status": ["Open", "Open", "Open (partial comparison in the repository)", "Open"]}), hide_index=True, width="stretch")
+    st.subheader("About and reproducing")
+    st.markdown("Built by a second-year ceramic engineering student with help from Claude (Anthropic), which wrote most of the code and first drafts; "
+                "the topic, scope and the claims are the student's responsibility. All data are simulated. "
+                "To check the headline numbers: `pip install -r requirements.txt`, then `python reproduce.py`. Tests run on every push.")
 
 
 # --------------------------------------------------------------------------- page: results explorer
