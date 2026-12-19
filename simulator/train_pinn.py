@@ -1,7 +1,7 @@
 """
 train_pinn.py  (Week 6)
 Trains the same GRU as train_gru.py with four loss settings and compares them on VALIDATION furnaces only:
-    (0, 0)  data only                 (lam_bounds, lam_mono) = the weights of the two physics terms in physics_loss.py (which you wrote)
+    (0, 0)  data only                 (lam_bounds, lam_mono) = the weights of the two physics terms in physics_loss.py
     (1, 0)  + impossible-value penalty
     (0, 1)  + no-regrowth penalty
     (1, 1)  both

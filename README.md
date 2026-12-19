@@ -4,7 +4,7 @@ Can you tell how much of a blast furnace hearth lining is left, and how thick th
 
 I'm a ceramic engineering student at NIT Rourkela, and this is an independent project. The hearth lining is a refractory, so wear is a materials problem first. The neural networks are only there to read the thermocouples.
 
-**Everything here runs on simulated data.** I wrote a heat-transfer model of the hearth wall and generated the furnaces from it. Real plant data was only used to set sensor noise and how often sensors drop out. Nothing has been checked against a real furnace, and no domain expert has looked at the physics.
+**Everything here runs on simulated data.** The code includes a heat-transfer model of the hearth wall, and the furnaces are generated from it. Real plant data was only used to set sensor noise and how often sensors drop out. Nothing has been checked against a real furnace, and no domain expert has looked at the physics.
 
 **Live dashboard:** https://hearth-pinn-wear-estimation-yv5bf5el9qzcdg6kkqumh6.streamlit.app/ (free hosting, so click the wake-up button if it is asleep)
 **Full report:** [report/hearth-wear-estimation-report.docx](report/hearth-wear-estimation-report.docx)
@@ -88,9 +88,9 @@ The dashboard needs only `pip install -r dashboard/requirements.txt` and `python
 
 ## Licence and credit
 
-MIT licence. I built this with help from Claude (Anthropic) for code, experiments and drafting, and I'm the one responsible for the content.
+MIT licence. This project was built with Claude (Anthropic), which wrote the code and first drafts; see "Who did what" below.
 
-**Who did what.** Claude wrote most of the simulator, training and experiment code, the tests, the dashboard and the first drafts of the report and docs. I chose the topic and scope, decided which experiments to run (for example the heat-conduction loss), reviewed the results and am responsible for what is claimed. *(Edit this paragraph to say exactly which parts you wrote and checked yourself.)*
+**Who did what.** Claude (Anthropic) wrote all of the code in this repository (simulator, training and experiment code, tests, dashboard) and the first drafts of the report and docs. I chose the topic, directed the work, ran it and published it. I did not write the code myself; I am learning it by working through it, and I will update this section as I take over parts of it.
 
 ## Reproduce the headline numbers
 

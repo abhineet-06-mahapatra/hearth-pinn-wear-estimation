@@ -227,8 +227,8 @@ def page_overview():
                           "Sensor-layout study (where a fourth sensor adds most)."],
         "Status": ["Open", "Open", "Open (partial comparison in the repository)", "Open"]}), hide_index=True, width="stretch")
     st.subheader("About and reproducing")
-    st.markdown("Built by a second-year ceramic engineering student with help from Claude (Anthropic), which wrote most of the code and first drafts; "
-                "the topic, scope and the claims are the student's responsibility. All data are simulated. "
+    st.markdown("Directed by a second-year ceramic engineering student; the code and first drafts were written by Claude (Anthropic). "
+                "The student chose the topic and scope and is learning the code. All data are simulated. "
                 "To check the headline numbers: `pip install -r requirements.txt`, then `python reproduce.py`. Tests run on every push.")
 
 
