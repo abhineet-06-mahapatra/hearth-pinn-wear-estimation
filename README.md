@@ -15,6 +15,8 @@ I'm a ceramic engineering student at NIT Rourkela, and this is an independent pr
 
 The simulator models one slice of the wall: hot metal, the skull, a ceramic layer, carbon blocks, a backing layer and cooling water. Over two simulated years the lining wears, the skull grows and melts, and the thermocouples record temperatures with noise and outages. I generated 200 such furnaces and split them by furnace into 140 for training, 30 for validation and 30 for testing, plus 20 more with a carbon conductivity outside the training range. The 30 test and 20 out-of-range furnaces were kept unseen until the end.
 
+The 1150 °C isotherm is the line inside the wall where the temperature is 1150 °C, about where liquid iron freezes. Its distance from the carbon cold face is one of the three things estimated, along with the skull thickness and the remaining wall.
+
 I compared three ways of estimating the change in skull, wall and 1150 °C isotherm position:
 
 - a classical method that extends the line through two thermocouples,
@@ -59,7 +61,7 @@ I then added simpler models, gave every model the number of days since day 0, an
 
 The "physics" in the networks above is two inequality rules, so I also tried a loss built on the heat equation: the network proposes the thicknesses and the unknown material values, a steady heat-conduction model turns them into thermocouple readings, and the loss is the mismatch ([details](docs/findings_residual.md)). I tested it with all wear labels and with only 25% or 10% of furnaces labelled, and scored everything once on 50 new furnaces.
 
-**It did not reliably help.** With all labels it moved the 1150 °C and wall scores by +0.02 to +0.03, inside the noise. With few labels the scores depend mostly on which furnaces happen to be labelled, and one apparent gain (+0.2, on high-conductivity furnaces with 25% labels) did not show up at 10% or 100%. The reason is in the physics: a 10 cm change in wall thickness moves the thermal resistance by only a few percent, so the thermocouples cannot show it, and a loss cannot add information the sensors do not carry. The residual rules out errors of about 20 cm, not 10 cm.
+**It did not reliably help.** Of 18 comparisons on the new furnaces, 4 had a bootstrap interval that excluded zero (so 14 spanned zero), and those 4 pointed both ways. With all labels it moved the 1150 °C and wall scores by +0.02 to +0.03, inside the noise. With few labels the scores depend mostly on which furnaces happen to be labelled, and one apparent gain (+0.2, on high-conductivity furnaces with 25% labels) did not show up at 10% or 100%. The reason is in the physics: a 10 cm change in wall thickness moves the thermal resistance by only a few percent, so the thermocouples cannot show it, and a loss cannot add information the sensors do not carry. The residual rules out errors of about 20 cm, not 10 cm.
 
 ![What the heat-conduction residual can see](figures/identifiability.png)
 
