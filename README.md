@@ -13,7 +13,7 @@ I'm a ceramic engineering student at NIT Rourkela, and this is an independent pr
 
 ## What I did
 
-The simulator models one slice of the wall: hot metal, the skull, a ceramic layer, carbon blocks, a backing layer and cooling water. Over two simulated years the lining wears, the skull grows and melts, and the thermocouples record temperatures with noise and outages. I generated 200 such furnaces and kept 50 of them (30 test, 20 with a carbon conductivity outside the training range) unseen until the end.
+The simulator models one slice of the wall: hot metal, the skull, a ceramic layer, carbon blocks, a backing layer and cooling water. Over two simulated years the lining wears, the skull grows and melts, and the thermocouples record temperatures with noise and outages. I generated 200 such furnaces and split them by furnace into 140 for training, 30 for validation and 30 for testing, plus 20 more with a carbon conductivity outside the training range. The 30 test and 20 out-of-range furnaces were kept unseen until the end.
 
 I compared three ways of estimating the change in skull, wall and 1150 °C isotherm position:
 
