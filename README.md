@@ -1,5 +1,7 @@
 # Estimating blast furnace hearth wear from thermocouples
 
+[![tests](https://github.com/abhineet-06-mahapatra/hearth-pinn-wear-estimation/actions/workflows/tests.yml/badge.svg)](https://github.com/abhineet-06-mahapatra/hearth-pinn-wear-estimation/actions/workflows/tests.yml) ![licence](https://img.shields.io/badge/licence-MIT-blue) ![data](https://img.shields.io/badge/data-simulated-orange)
+
 Can you tell how much of a blast furnace hearth lining is left, and how thick the protective skull on it is, from three thermocouples in the wall? And what happens to that estimate when one of the thermocouples fails?
 
 I'm a ceramic engineering student at NIT Rourkela, and this is an independent project. The hearth lining is a refractory, so wear is a materials problem first. The neural networks are only there to read the thermocouples.
@@ -10,6 +12,26 @@ I'm a ceramic engineering student at NIT Rourkela, and this is an independent pr
 **Full report:** [report/hearth-wear-estimation-report.docx](report/hearth-wear-estimation-report.docx)
 
 ![The simulated hearth wall](figures/report/wall-model.png)
+
+## At a glance
+
+| | |
+|---|---|
+| **Question** | Can three thermocouples in a blast furnace hearth wall tell how much lining and protective skull remain, and what happens when sensors fail? |
+| **Data** | Simulated: 220 furnaces × 730 days (160,600 daily records) from a heat-transfer model of a 5-element wall, using published wear rates (16 to 38 mm/yr). 140 / 30 / 30 train / validation / test furnaces, plus 20 out-of-range furnaces. |
+| **Best result** | Skull-thickness change: R² 0.85 on 30 held-out furnaces (0.81 out of range), against −0.55 for straight-line extrapolation. |
+| **Plausibility** | Two physical rules cut impossible predictions from 27% to 8%. |
+| **Hard limit** | A 10 cm wall change moves total thermal resistance by only 2 to 9%, about the same as the uncertainty in material conductivity, so wall loss is estimated weakly (R² 0.34). |
+| **Negative result** | A heat-equation loss gave no reliable gain: 14 of 18 bootstrap intervals spanned zero. Reported as a null result. |
+| **Robustness** | Losing two of three sensors cost about 0.07 R² on new in-range furnaces. |
+| **Checks** | 171 automated tests, green on GitHub Actions. A Streamlit dashboard with six pages. |
+| **Not claimed** | No plant validation, no expert review of the physics, not real-time. All data are simulated. |
+
+**Contents:** [What I did](#what-i-did) · [Why the wall is hard to see](#why-the-wall-is-hard-to-see) · [Results](#results) · [Follow-up](#follow-up-is-the-network-needed) · [Heat-conduction loss](#does-a-heat-conduction-loss-help) · [Limits](#limits) · [Running it](#running-it) · [Who did what](#licence-and-credit)
+
+## Why it matters
+
+A hearth that wears through can cause a breakout of liquid iron, so plants try to follow its wear. The wear is hidden behind the wall, and the thermocouples that are meant to reveal it also fail. This project asks how much a small set of temperature sensors can reveal, and says plainly where the answer stops.
 
 ## What I did
 
@@ -22,6 +44,12 @@ I compared three ways of estimating the change in skull, wall and 1150 °C isoth
 - a classical method that extends the line through two thermocouples,
 - a GRU network trained on the readings (ridge and boosted trees were added in a follow-up),
 - the same GRU with two physical constraints added to its loss: thicknesses can't be negative, and the wall can't grow back.
+
+## Why the wall is hard to see
+
+Heat flows through the layers in series: q = (T_hot − T_water) / total resistance, and the same q crosses every layer. For a worked example (hot-metal film h = 30, skull 0.10 m at k = 2, ceramic 0.40 m at k = 5, carbon 1.20 m at k = 25, backing 0.0142 m²·K/W) the total resistance is 0.2255 m²·K/W, the heat flux is about 6385 W/m², and the three thermocouples read about 182, 233 and 284 °C.
+
+Now make the ceramic 10 cm thinner and lower its conductivity from 5 to 3.75. The total resistance and the three readings stay identical, but the 1150 °C line has moved by 10 cm. No model can tell these two walls apart from these sensors. This is the identifiability limit that shaped the whole project: the skull (a large effect, about 70 °C at the hottest thermocouple) can be recovered, and the wall mostly cannot.
 
 ## Results
 
